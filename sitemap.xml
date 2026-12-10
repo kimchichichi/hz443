@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 배포 시 tools/build_public.sh 에 BASE_URL=https://실제도메인 을 넣으면 절대 URL로 다시 씁니다. 상대경로 loc은 검색엔진에 무효입니다. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>landing.html</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>search.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>cv.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>guides/index.html</loc><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>guides/piano.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>guides/language.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>guides/fees.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>guides/deadlines.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>glossary.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>dashboard.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>about.html</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>contact.html</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>legal.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+</urlset>

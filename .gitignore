@@ -1,0 +1,8 @@
+.DS_Store
+dist/
+*.pyc
+__pycache__/
+.venv/
+.env
+.env.*
+supabase/.temp/

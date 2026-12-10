@@ -1,0 +1,13 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "search",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "8790"],
+      "port": 8790,
+      "cwd": "/Users/jieunkim/Desktop/german-music-admission",
+      "autoPort": false
+    }
+  ]
+}

@@ -1,0 +1,1661 @@
+{
+  "출처_패턴": "https://www.hfm-berlin.de/en/application/our-study-programmes/{instrument}/",
+  "바이올린": {
+    "_url": "https://www.hfm-berlin.de/en/application/our-study-programmes/violin/",
+    "학제별": {
+      "Bachelor": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "A video recording of at least 10 minutes with the highest possible recording quality. The recording does not have to be taken in one take, single recordings are permitted.",
+            "No cuts may be made within a movement/piece.",
+            "The recordings must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "1 movement each from 2 works from different epochs of different character, one of which must be from the Baroque or Classical period. They can also be violin concertos or virtuoso pieces. It is also possible to play only parts of the works."
+          ]
+        },
+        "본오디션_프로그램": [
+          {
+            "머리글": "Three works of various styles following the guidelines below:",
+            "하위": [
+              "the opening movement from a concerto of the 19th/20th century or a virtuoso piece comparable to Saint Saëns' \"Introduction and Rondo Capriccioso\"",
+              "a movement from a Sonata or Partita for Violin Solo by J. S. Bach or a concerto movement from the First Viennese School",
+              "a work of your choice (no sonatas for violin/piano)"
+            ]
+          }
+        ]
+      },
+      "Master": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "A video recording of at least 10 minutes with the highest possible recording quality. The recording does not have to be taken in one take, single recordings are permitted.",
+            "No cuts may be made within a movement/piece.",
+            "The recordings must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "1 movement each from 2 works from different epochs of different character, one of which must be from the Baroque or Classical period. They can also be violin concertos or virtuoso pieces. It is also possible to play only parts of the works."
+          ]
+        },
+        "본오디션_프로그램": [
+          "Four movements from four different works of four different styles, one being baroque."
+        ]
+      },
+      "Master Concertmaster/Solo Performance": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "A video recording of at least 10 minutes with the highest possible recording quality. The recording does not have to be taken in one take, single recordings are permitted.",
+            "No cuts may be made within a movement/piece.",
+            "The recordings must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "1 movement each from 2 works from different epochs of different character, one of which must be from the Baroque or Classical period. They can also be violin concertos or virtuoso pieces. It is also possible to play only parts of the works."
+          ]
+        },
+        "본오디션_프로그램": [
+          "four complete works of four different styles, with one Baroque work"
+        ]
+      },
+      "Konzertexamen": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "A video recording of at least 10 minutes with the highest possible recording quality. The recording does not have to be taken in one take, single recordings are permitted.",
+            "No cuts may be made within a movement/piece.",
+            "The recordings must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "1 movement each from 2 works from different epochs of different character. They can also be violin concertos or virtuoso pieces. It is also possible to play only parts of the works."
+          ]
+        },
+        "본오디션_프로그램": [
+          "four complete works of four different styles, one of which must be Baroque and the other Classical"
+        ]
+      },
+      "Junior Scholars": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "A video recording of at least 10 minutes with the highest possible recording quality. The recording does not have to be taken in one take, single recordings are permitted.",
+            "No cuts may be made within a movement/piece.",
+            "The recordings must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "1 movement each from 2 works from different epochs of different character. They can also be violin concertos or virtuoso pieces. It is also possible to play only parts of the works."
+          ]
+        },
+        "본오디션_프로그램": [
+          "two works from at least two stylistic epochs",
+          "examination of instrumental technique"
+        ]
+      }
+    }
+  },
+  "비올라": {
+    "_url": "https://www.hfm-berlin.de/en/application/our-study-programmes/viola/",
+    "학제별": {
+      "Bachelor": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "A video recording of 15 minutes with the highest possible recording quality. The recording does not have to be taken in one take, single recordings are permitted.",
+            "Optionally, 1-2 videos with chamber music or solo can be added, if available.",
+            "No cuts may be made within a movement/piece.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "15 minutes free choice of work with a presentation as varied as possible. It is also possible to play only parts from different works."
+          ]
+        },
+        "본오디션_프로그램": [
+          "Free choice of works, including 1 work from the baroque period, 1 classical work (for example Hoffmeister Etudes, concertos by Stamitz, Hoffmeister, Zelter or pieces by Hummel) and 1 other style",
+          "sight-reading"
+        ]
+      },
+      "Master": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "A video recording of 20 minutes with the highest possible recording quality. The recording does not have to be taken in one take, single recordings are permitted.",
+            "Optionally, 1-2 videos with chamber music or solo can be added, if available.",
+            "No cuts may be made within a movement/piece.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "20 minutes free choice of work with a presentation as varied as possible. It is also possible to play only parts from different works."
+          ]
+        },
+        "본오디션_프로그램": [
+          "Free choice of works, but at least 3 works, including 1 compulsory work from the Baroque period, 1 classical work (e.g. Hoffmeister Etudes, concertos by Stamitz, Hoffmeister, Zelter or pieces by Hummel) and at least 1 work from another style.",
+          "sight-reading"
+        ]
+      },
+      "Konzertexamen": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "At least 1 video in the best possible recording quality each in accordance with the repertoire requirements listed",
+            "Optionally, 1-2 videos with chamber music or solo can be added, if available",
+            "No cuts may be made within a movement/piece.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "complete concerts by Bartok, Hindemith, or Walton",
+            "complete Mozart Sinfonia Concertante or Mozart Clarinet Concerto",
+            "Ligeti solo sonata",
+            "3 solo orchestral parts of your choice"
+          ]
+        },
+        "본오디션_프로그램": [
+          "four complete works of four different styles, one of which must be Baroque and the other Classical"
+        ]
+      },
+      "Junior Scholars": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "At least 1 video in the best possible recording quality each in accordance with the repertoire requirements listed",
+            "Optionally, 1-2 videos with excerpts from concerts can be added, if available.",
+            "No cuts may be made within a movement/piece.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "3 works of free choice, please choose different styles and choose as different characters and ways of playing as possible."
+          ]
+        },
+        "본오디션_프로그램": [
+          "two works from at least two stylistic epochs",
+          "examination of instrumental technique"
+        ]
+      }
+    }
+  },
+  "첼로": {
+    "_url": "https://www.hfm-berlin.de/en/application/our-study-programmes/cello/",
+    "학제별": {
+      "Bachelor": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video recording in the best possible recording quality each for the individual requirements for the repertoire listed under no. 2.",
+            "Piano accompaniment is not required.",
+            "The recordings may not be cut, but must be recorded in one piece.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "2 movements from a suite by Johann Sebastian Bach",
+            "Head movement from a sonata",
+            "Exposition from the head movement of a concert",
+            "Etude by David Popper"
+          ]
+        },
+        "본오디션_프로그램": [
+          "an étude of medium difficulty level (e.g. Popper/High School)",
+          "one concerto movement",
+          "one movement of a sonata with or without piano",
+          "sight-reading"
+        ]
+      },
+      "Master": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video recording in the best possible recording quality each for the individual requirements for the repertoire listed below.",
+            "Piano accompaniment is not required.",
+            "The recordings may not be cut/edited, but must be recorded in one take.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "2 movements from a suite by Johann Sebastian Bach",
+            "Head movement from a sonata",
+            "Exposition from the head movement of a concert",
+            "1 work of free choice after 1960"
+          ]
+        },
+        "본오디션_프로그램": [
+          "Four movements from four different works of different styles, one being baroque."
+        ]
+      },
+      "Konzertexamen": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video recording in the best possible recording quality each for the individual requirements for the repertoire listed under no. 2.",
+            "Piano accompaniment is not required.",
+            "The recordings may not be cut, but must be recorded in one piece.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "Johann Sebastian Bach - 1 Prelude from Suite No. IV or V or VI",
+            "Exposition from Haydn D Major Cello Concerto",
+            "Exposition from Dvorak Cello Concerto",
+            "1 work of choice after 1960"
+          ]
+        },
+        "본오디션_프로그램": [
+          "four complete works of four different styles, one of which must be Baroque and the other Classical"
+        ]
+      },
+      "Junior Scholars": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video recording in the best possible recording quality each for the individual requirements for the repertoire listed below.",
+            "Piano accompaniment is not required.",
+            "The recordings may not be cut, but must be recorded in one piece.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "2 pieces from different epochs"
+          ]
+        },
+        "본오디션_프로그램": [
+          "two works from at least two stylistic epochs",
+          "examination of instrumental technique"
+        ]
+      }
+    }
+  },
+  "콘트라바스": {
+    "_url": "https://www.hfm-berlin.de/en/application/our-study-programmes/double-bass/",
+    "학제별": {
+      "Bachelor": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "A video recording of 10-15 minutes with the highest possible recording quality. The recording does not have to be taken in one take, single recordings are permitted.",
+            "No cuts may be made within a movement/piece.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "The pieces shall be chosen in accordance with the detailed requirements for the audition exam and one movement shall be recorded each."
+          ]
+        },
+        "본오디션_프로그램": [
+          "an étude of medium difficulty level",
+          "a Classical concerto movement",
+          "two movements of a Baroque sonata",
+          "sight-reading"
+        ]
+      },
+      "Master": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "A video recording of 10-15 minutes with the highest possible recording quality. The recording does not have to be taken in one take, single recordings are permitted.",
+            "No cuts may be made within a movement/piece.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "The pieces shall be chosen in accordance with the detailed requirements for the audition exam and one movement shall be recorded each."
+          ]
+        },
+        "본오디션_프로그램": [
+          "Works of four different styles, with one Baroque work"
+        ]
+      },
+      "Konzertexamen": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "A video recording of 10-15 minutes with the highest possible recording quality. The recording does not have to be taken in one take, single recordings are permitted.",
+            "No cuts may be made within a movement/piece.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "The pieces shall be chosen in accordance with the detailed requirements for the audition exam and at least one movement shall be recorded each."
+          ]
+        },
+        "본오디션_프로그램": [
+          "four complete works of four different styles, one of which must be Baroque and the other Classical"
+        ]
+      },
+      "Junior Scholars": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "A video recording of 10-15 minutes with the highest possible recording quality. The recording does not have to be taken in one take, single recordings are permitted.",
+            "No cuts may be made within a movement/piece.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "The pieces shall be chosen in accordance with the detailed requirements for the audition exam and one movement shall be recorded each."
+          ]
+        },
+        "본오디션_프로그램": [
+          "two works from at least two stylistic epochs",
+          "examination of instrumental technique"
+        ]
+      }
+    }
+  },
+  "하프": {
+    "_url": "https://www.hfm-berlin.de/en/application/our-study-programmes/harp/",
+    "학제별": {
+      "Bachelor": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "The picture detail must be such that the face, hands, arms and the entire instrument are clearly visible.",
+            "The best possible audio quality is recommended (if you have the choice: WITHOUT compression).",
+            "The recordings may not be edited within a work, but must be recorded in one piece.",
+            "Preferably one video per work and clearly named.",
+            "The videos must not be older than one year."
+          ],
+          "레파토리_요건": [
+            "The pieces shall be chosen in accordance with the detailed requirements for the audition exam and one movement shall be recorded each."
+          ]
+        },
+        "본오디션_프로그램": [
+          "three solo pieces from three different epochs"
+        ]
+      },
+      "Master": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "The picture detail must be such that the face, hands, arms and the entire instrument are clearly visible.",
+            "The best possible audio quality is recommended (if you have the choice: WITHOUT compression).",
+            "The recordings may not be edited within a work, but must be recorded in one piece.",
+            "Preferably one video per work and clearly named.",
+            "The videos must not be older than one year."
+          ],
+          "레파토리_요건": [
+            "The pieces shall be chosen in accordance with the detailed requirements for the audition exam and one movement shall be recorded each."
+          ]
+        },
+        "본오디션_프로그램": [
+          "Works of four different styles, with one Baroque work"
+        ]
+      },
+      "Konzertexamen": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "The picture detail must be such that the face, hands, arms and the entire instrument are clearly visible.",
+            "The best possible audio quality is recommended (if you have the choice: WITHOUT compression).",
+            "The recordings may not be edited within a work, but must be recorded in one piece.",
+            "Preferably one video per work and clearly named.",
+            "The videos must not be older than one year."
+          ],
+          "레파토리_요건": [
+            "The pieces shall be chosen in accordance with the detailed requirements for the audition exam and one movement shall be recorded each."
+          ]
+        },
+        "본오디션_프로그램": [
+          "three complete works of different styles",
+          "one harp concerto"
+        ]
+      },
+      "Junior Scholars": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "The picture detail must be such that the face, hands, arms and the entire instrument are clearly visible.",
+            "The best possible audio quality is recommended (if you have the choice: WITHOUT compression).",
+            "The recordings may not be edited within a work, but must be recorded in one piece.",
+            "Preferably one video per work and clearly named.",
+            "The videos must not be older than one year."
+          ],
+          "레파토리_요건": [
+            "The pieces shall be chosen in accordance with the detailed requirements for the audition exam and one movement shall be recorded each."
+          ]
+        },
+        "본오디션_프로그램": [
+          "two works from at least two stylistic epochs",
+          "examination of instrumental technique"
+        ]
+      }
+    }
+  },
+  "기타": {
+    "_url": "https://www.hfm-berlin.de/en/application/our-study-programmes/guitar/",
+    "학제별": {
+      "Bachelor": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "The picture detail must be such that the face, hands, arms and the entire instrument are clearly visible",
+            "The best possible audio quality is recommended (if you have the choice: WITHOUT compression).",
+            "Each work must be a continuous live recording.",
+            "The videos must not be older than one year and may contain works from the prepared examination program.",
+            "Preferably one video per work and clearly named."
+          ],
+          "레파토리_요건": [
+            "A challenging work of the Baroque (e.g. one movement or several movements of a suite, sonata, partita)",
+            "a challenging work of the 19th century or the modern age",
+            "a technically challenging Etude of free choice (e.g. Sor op. 6, op. 29; Coste op. 38, Villa-Lobos"
+          ]
+        },
+        "본오디션_프로그램": [
+          "a challenging work of the Baroque (e.g. one movement or several movements of a suite, sonata, partita)",
+          "a challenging work of the 19th century or the modern age",
+          "a technically challenging Etude of free choice (e.g. Sor op. 6, op. 29; Coste op. 38, Villa-Lobos))"
+        ]
+      },
+      "Master": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "The picture detail must be such that the face, hands, arms and the entire instrument are clearly visible",
+            "The best possible audio quality is recommended (if you have the choice: WITHOUT compression).",
+            "Each work must be a continuous live recording.",
+            "The videos must not be older than one year and may contain works from the prepared examination program.",
+            "Preferably one video per work and clearly named."
+          ],
+          "레파토리_요건": [
+            "The pieces shall be chosen in accordance with the detailed requirements for the audition exam."
+          ]
+        },
+        "본오디션_프로그램": [
+          "Works of four different styles, with one Baroque work"
+        ]
+      },
+      "Konzertexamen": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "The picture detail must be such that the face, hands, arms and the entire instrument are clearly visible",
+            "The best possible audio quality is recommended (if you have the choice: WITHOUT compression).",
+            "Each work must be a continuous live recording, no cuts may be made within a movement/piece.",
+            "The videos must not be older than one year and may contain works from the prepared examination program.",
+            "Preferably one video per work and clearly named."
+          ],
+          "레파토리_요건": [
+            "The pieces shall be chosen in accordance with the detailed requirements for the audition exam."
+          ]
+        },
+        "본오디션_프로그램": [
+          "four complete works of four different styles, one of which must be Baroque and the other Classical"
+        ]
+      },
+      "Junior Scholars": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "The picture detail must be such that the face, hands, arms and the entire instrument are clearly visible",
+            "The best possible audio quality is recommended (if you have the choice: WITHOUT compression).",
+            "Each work must be a continuous live recording.",
+            "The videos must not be older than one year and may contain works from the prepared examination program.",
+            "Preferably one video per work and clearly named."
+          ],
+          "레파토리_요건": [
+            "The pieces shall be chosen in accordance with the detailed requirements for the audition exam."
+          ]
+        },
+        "본오디션_프로그램": [
+          "two works from at least two stylistic epochs",
+          "examination of instrumental technique"
+        ]
+      }
+    }
+  },
+  "플루트": {
+    "_url": "https://www.hfm-berlin.de/en/application/our-study-programmes/flute/",
+    "학제별": {
+      "Bachelor": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video in the best possible recording quality, about 20 minutes, with the whole performance, it may be cut between movements, but not within one movement",
+            "If no piano accompaniment is possible, the recording may be made without piano accompaniment; recordings without piano accompaniment have no disadvantage and recordings with piano accompaniment have no advantage.",
+            "The videos must not be older than one year."
+          ],
+          "레파토리_요건": [
+            "A. Honeger „Danse de la Chèvre“",
+            "Etude: J. Andersen nr. 3 op 15",
+            "one piece, even a single movement, of free choice"
+          ]
+        },
+        "본오디션_프로그램": [
+          "The audition programme for flute is determined anew for each entrance examination and applies equally to all applicants. All invited applicants must prepare a standardised compulsory programme for participation in the entrance examination. Together with the invitation to the entrance examination, the invited applicants will also be informed via the application portal of any optional literature to be prepared for the presentation in the entrance examination."
+        ]
+      },
+      "Master": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video in the best possible recording quality, about 20 minutes, with the whole performance, it may be cut between movements, but not within one movement",
+            "If no piano accompaniment is possible, the recording may be made without piano accompaniment; recordings without piano accompaniment have no disadvantage and recordings with piano accompaniment have no advantage.",
+            "The videos must not be older than one year."
+          ],
+          "레파토리_요건": [
+            "Eugène Bozza „Image“",
+            "Orchestra excerpt: Mendelssohn-Scherzo from „ein Sommernachtstraum”",
+            "two pieces, also single movements, of free choice but of differing style epochs"
+          ]
+        },
+        "본오디션_프로그램": [
+          "The audition programme for flute is determined anew for each entrance examination and applies equally to all applicants. All invited applicants must prepare a standardised compulsory programme for participation in the entrance examination. Together with the invitation to the entrance examination, the invited applicants will also be informed via the application portal of any optional literature to be prepared for the presentation in the entrance examination."
+        ]
+      },
+      "Konzertexamen": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video in the best possible recording quality, about 30 minutes, with the whole performance, it may be cut between movements, but not within one movement",
+            "If no piano accompaniment is possible, the recording may be made without piano accompaniment; recordings without piano accompaniment have no disadvantage and recordings with piano accompaniment have no advantage.",
+            "The videos must not be older than one year."
+          ],
+          "레파토리_요건": [
+            "Karg Elert \"Chaconne\" op.107-30",
+            "Carl Philipp Emanuel Bach Solo Sonata in A minor Wq.132, H5623 and",
+            "two pieces, also single movements, free choice, but of different stylistic periods"
+          ]
+        },
+        "본오디션_프로그램": [
+          {
+            "머리글": "four complete works of four different styles",
+            "하위": [
+              "at least one work must be performed by heart"
+            ]
+          }
+        ]
+      },
+      "Junior Scholars": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video in the best possible recording quality, about 20 minutes, with the whole performance, it may be cut between movements, but not within one movement",
+            "If no piano accompaniment is possible, the recording may be made without piano accompaniment; recordings without piano accompaniment have no disadvantage and recordings with piano accompaniment have no advantage.",
+            "The videos must not be older than one year."
+          ],
+          "레파토리_요건": [
+            "3 pieces, also single movements, of free choice, but of different style epochs."
+          ]
+        },
+        "본오디션_프로그램": [
+          "two works from at least two stylistic epochs",
+          "examination of instrumental technique"
+        ]
+      }
+    }
+  },
+  "오보에": {
+    "_url": "https://www.hfm-berlin.de/en/application/our-study-programmes/oboe/",
+    "학제별": {
+      "Bachelor": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video in the best possible recording quality, about 20 minutes, with the whole performance, it may be cut between movements, but not within one movement,",
+            "If no piano accompaniment is possible, the recording may be made without piano accompaniment; recordings without piano accompaniment have no disadvantage and recordings with piano accompaniment have no advantage.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "3 pieces, also single movements, of free choice but of different style epochs and, if applicable, without piano accompaniment."
+          ]
+        },
+        "본오디션_프로그램": [
+          "presentation of three works of your choice from varying stylistic epochs",
+          "sight-reading"
+        ]
+      },
+      "Master": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video in the best possible recording quality, about 20 minutes, with the whole performance, it may be cut between movements, but not within one movement,",
+            "If no piano accompaniment is possible, the recording may be made without piano accompaniment; recordings without piano accompaniment have no disadvantage and recordings with piano accompaniment have no advantage.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "3 pieces, also single movements, of free choice but of different style epochs and, if applicable, without piano accompaniment."
+          ]
+        },
+        "본오디션_프로그램": [
+          "Works of four different styles, with one Baroque work"
+        ]
+      },
+      "Konzertexamen": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video in the best possible recording quality, about 30 minutes, with the whole performance, it may be cut between movements, but not within one movement,",
+            "If no piano accompaniment is possible, the recording may be made without piano accompaniment; recordings without piano accompaniment have no disadvantage and recordings with piano accompaniment have no advantage.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "4 pieces, also single movements, of free choice but of different style epochs and, if applicable, without piano accompaniment."
+          ]
+        },
+        "본오디션_프로그램": [
+          {
+            "머리글": "four complete works of four different styles",
+            "하위": [
+              "at least one work must be performed by heart"
+            ]
+          }
+        ]
+      },
+      "Junior Scholars": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video in the best possible recording quality, about 20 minutes, with the whole performance, it may be cut between movements, but not within one movement,",
+            "If no piano accompaniment is possible, the recording may be made without piano accompaniment; recordings without piano accompaniment have no disadvantage and recordings with piano accompaniment have no advantage.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "3 pieces, also single movements, of free choice but of different style epochs and, if applicable, without piano accompaniment."
+          ]
+        },
+        "본오디션_프로그램": [
+          "two works from at least two stylistic epochs",
+          "examination of instrumental technique"
+        ]
+      }
+    }
+  },
+  "클라리넷": {
+    "_url": "https://www.hfm-berlin.de/en/application/our-study-programmes/clarinet/",
+    "학제별": {
+      "Bachelor": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "Total duration of the recording: approx. 20 minutes, each piece and the 6 etudes must be recorded without cutting and in the best possible quality.",
+            "If no piano accompaniment is possible, the recording may be made without piano accompaniment; recordings without piano accompaniment have no disadvantage and recordings with piano accompaniment have no advantage.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "Fritz Kröpsch: 6 Etudes in a self-chosen key from issue 1",
+            "2 works from different style epochs"
+          ]
+        },
+        "본오디션_프로그램": [
+          "presentation of three works of your choice from varying stylistic epochs",
+          "sight-reading"
+        ]
+      },
+      "Master": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "Duration 30-35 minutes, each work must be recorded without cutting and in the best possible quality.",
+            "If no piano accompaniment is possible, the recording may be made without piano accompaniment; recordings without piano accompaniment have no disadvantage and recordings with piano accompaniment have no advantage.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "Works from at least 3 style epochs and, if applicable, without piano accompaniment."
+          ]
+        },
+        "본오디션_프로그램": [
+          "works of three different styles"
+        ]
+      },
+      "Konzertexamen": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video in the best possible recording quality, about 30 minutes, with the whole performance, it may be cut between movements, but not within one movement,",
+            "if no piano accompaniment is possible, the recording may be made without piano accompaniment; recordings without piano accompaniment have no disadvantage and recordings with piano accompaniment have no advantage.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "4 pieces, also single movements, of free choice but of different style epochs and, if applicable, without piano accompaniment."
+          ]
+        },
+        "본오디션_프로그램": [
+          {
+            "머리글": "four complete works of four different styles",
+            "하위": [
+              "at least one work must be performed by heart"
+            ]
+          }
+        ]
+      },
+      "Junior Scholars": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video in the best possible recording quality, about 20 minutes, with the whole performance, it may be cut between movements, but not within one movement,",
+            "if no piano accompaniment is possible, the recording may be made without piano accompaniment; recordings without piano accompaniment have no disadvantage and recordings with piano accompaniment have no advantage.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "3 pieces, also single movements, of free choice but of different style epochs and, if applicable, without piano accompaniment."
+          ]
+        },
+        "본오디션_프로그램": [
+          "two works from at least two stylistic epochs",
+          "examination of instrumental technique"
+        ]
+      }
+    }
+  },
+  "바순": {
+    "_url": "https://www.hfm-berlin.de/en/application/our-study-programmes/bassoon/",
+    "학제별": {
+      "Bachelor": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video in the best possible recording quality, about 20 minutes, with the whole performance, it may be cut between movements, but not within one movement,",
+            "if no piano accompaniment is possible, the recording may be made without piano accompaniment; recordings without piano accompaniment have no disadvantage and recordings with piano accompaniment have no advantage.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "3 pieces, also single movements, of free choice but of different style epochs and, if applicable, without piano accompaniment."
+          ]
+        },
+        "본오디션_프로그램": [
+          "presentation of three works of your choice from varying stylistic epochs",
+          "sight-reading"
+        ]
+      },
+      "Master": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video in the best possible recording quality, about 20 minutes, with the whole performance, it may be cut between movements, but not within one movement,",
+            "if no piano accompaniment is possible, the recording may be made without piano accompaniment; recordings without piano accompaniment have no disadvantage and recordings with piano accompaniment have no advantage.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "3 pieces, also single movements, of free choice but of different style epochs and, if applicable, without piano accompaniment."
+          ]
+        },
+        "본오디션_프로그램": [
+          "Works of four different styles, with one Baroque work"
+        ]
+      },
+      "Konzertexamen": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video in the best possible recording quality, about 30 minutes, with the whole performance, it may be cut between movements, but not within one movement,",
+            "if no piano accompaniment is possible, the recording may be made without piano accompaniment; recordings without piano accompaniment have no disadvantage and recordings with piano accompaniment have no advantage.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "4 pieces, also single movements, of free choice but of different style epochs and, if applicable, without piano accompaniment."
+          ]
+        },
+        "본오디션_프로그램": [
+          "Works of four different styles, with one Baroque work"
+        ]
+      },
+      "Junior Scholars": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video in the best possible recording quality, about 20 minutes, with the whole performance, it may be cut between movements, but not within one movement,",
+            "if no piano accompaniment is possible, the recording may be made without piano accompaniment; recordings without piano accompaniment have no disadvantage and recordings with piano accompaniment have no advantage.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "3 pieces, also single movements, of free choice but of different style epochs and, if applicable, without piano accompaniment."
+          ]
+        },
+        "본오디션_프로그램": [
+          "two works from at least two stylistic epochs",
+          "examination of instrumental technique"
+        ]
+      }
+    }
+  },
+  "색소폰": {
+    "_url": "https://www.hfm-berlin.de/en/application/our-study-programmes/saxophone/",
+    "학제별": {
+      "Bachelor": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video in the best possible recording quality, about 20 minutes, with the whole performance, it may be cut between movements, but not within one movement,",
+            "if no piano accompaniment is possible, the recording may be made without piano accompaniment; recordings without piano accompaniment have no disadvantage and recordings with piano accompaniment have no advantage.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "3 pieces, also single movements, of free choice but of different style epochs and, if applicable, without piano accompaniment."
+          ]
+        },
+        "본오디션_프로그램": [
+          "Alexander Glazunov Concerto op.109",
+          "Jacques Ibert Concertino da camera",
+          "L.-E. Larsson Concerto op. 14",
+          "Henri Tomasi Concerto & Ballade",
+          "Claude Debussy Rhapsody",
+          "Frank Martin Ballade"
+        ]
+      },
+      "Master": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video in the best possible recording quality, about 20 minutes, with the whole performance, it may be cut between movements, but not within one movement,",
+            "if no piano accompaniment is possible, the recording may be made without piano accompaniment; recordings without piano accompaniment have no disadvantage and recordings with piano accompaniment have no advantage.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "4 pieces, also single movements, of free choice but of different style epochs and, if applicable, without piano accompaniment."
+          ]
+        },
+        "본오디션_프로그램": [
+          "Works of four different styles, with one Baroque work"
+        ]
+      },
+      "Konzertexamen": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video in the best possible recording quality, about 40 minutes, with the whole performance, it may be cut between movements, but not within one movement,",
+            "if no piano accompaniment is possible, the recording may be made without piano accompaniment; recordings without piano accompaniment have no disadvantage and recordings with piano accompaniment have no advantage.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "4 complete works of free choice but of different style epochs and, if applicable, without piano accompaniment, including a complete concerto to be performed from memory and a contemporary work."
+          ]
+        },
+        "본오디션_프로그램": [
+          {
+            "머리글": "four complete works of four different styles",
+            "하위": [
+              "at least one work must be performed by heart"
+            ]
+          }
+        ]
+      },
+      "Junior Scholars": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video in the best possible recording quality, about 20 minutes, with the whole performance, it may be cut between movements, but not within one movement,",
+            "if no piano accompaniment is possible, the recording may be made without piano accompaniment; recordings without piano accompaniment have no disadvantage and recordings with piano accompaniment have no advantage.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "3 pieces, also single movements, of free choice but of different style epochs and, if applicable, without piano accompaniment."
+          ]
+        },
+        "본오디션_프로그램": [
+          "two works from at least two stylistic epochs",
+          "examination of instrumental technique"
+        ]
+      }
+    }
+  },
+  "호른": {
+    "_url": "https://www.hfm-berlin.de/en/application/our-study-programmes/horn/",
+    "학제별": {
+      "Bachelor": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video in the best possible recording quality, about 20 minutes, with the whole performance, it may be cut between movements, but not within one movement,",
+            "if no piano accompaniment is possible, the recording may be made without piano accompaniment; recordings without piano accompaniment have no disadvantage and recordings with piano accompaniment have no advantage.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "3 pieces, also single movements, of free choice but of different style epochs and, if applicable, without piano accompaniment."
+          ]
+        },
+        "본오디션_프로그램": [
+          "presentation of three works of your choice from varying stylistic epochs",
+          "sight-reading"
+        ]
+      },
+      "Master": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video in the best possible recording quality, about 20 minutes, with the whole performance, it may be cut between movements, but not within one movement,",
+            "if no piano accompaniment is possible, the recording may be made without piano accompaniment; recordings without piano accompaniment have no disadvantage and recordings with piano accompaniment have no advantage.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "3 pieces, also single movements, of free choice but of different style epochs and, if applicable, without piano accompaniment."
+          ]
+        },
+        "본오디션_프로그램": [
+          "works of four different styles"
+        ]
+      },
+      "Konzertexamen": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video in the best possible recording quality, about 30 minutes, with the whole performance, it may be cut between movements, but not within one movement,",
+            "if no piano accompaniment is possible, the recording may be made without piano accompaniment; recordings without piano accompaniment have no disadvantage and recordings with piano accompaniment have no advantage.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "4 pieces, also single movements, of free choice but of different style epochs and, if applicable, without piano accompaniment."
+          ]
+        },
+        "본오디션_프로그램": [
+          {
+            "머리글": "four complete works of four different styles",
+            "하위": [
+              "at least one work must be performed by heart"
+            ]
+          }
+        ]
+      },
+      "Junior Scholars": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video in the best possible recording quality, about 20 minutes, with the whole performance, it may be cut between movements, but not within one movement,",
+            "if no piano accompaniment is possible, the recording may be made without piano accompaniment; recordings without piano accompaniment have no disadvantage and recordings with piano accompaniment have no advantage.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "3 pieces, also single movements, of free choice but of different style epochs and, if applicable, without piano accompaniment."
+          ]
+        },
+        "본오디션_프로그램": [
+          "two works from at least two stylistic epochs",
+          "examination of instrumental technique"
+        ]
+      }
+    }
+  },
+  "트럼펫": {
+    "_url": "https://www.hfm-berlin.de/en/application/our-study-programmes/trumpet/",
+    "학제별": {
+      "Bachelor": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video in the best possible recording quality, about 20 minutes, with the whole performance, it may be cut between movements, but not within one movement,",
+            "if no piano accompaniment is possible, the recording may be made without piano accompaniment; recordings without piano accompaniment have no disadvantage and recordings with piano accompaniment have no advantage.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "3 pieces, also single movements, of free choice but of different style epochs and, if applicable, without piano accompaniment."
+          ]
+        },
+        "본오디션_프로그램": [
+          "presentation of three works of your choice from varying stylistic epochs",
+          "sight-reading"
+        ]
+      },
+      "Master": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video in the best possible recording quality, about 20 minutes, with the whole performance, it may be cut between movements, but not within one movement,",
+            "if no piano accompaniment is possible, the recording may be made without piano accompaniment; recordings without piano accompaniment have no disadvantage and recordings with piano accompaniment have no advantage.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "3 pieces, also single movements, of free choice but of different style epochs and, if applicable, without piano accompaniment."
+          ]
+        },
+        "본오디션_프로그램": [
+          "works of four different styles"
+        ]
+      },
+      "Konzertexamen": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video in the best possible recording quality, about 30 minutes, with the whole performance, it may be cut between movements, but not within one movement,",
+            "if no piano accompaniment is possible, the recording may be made without piano accompaniment; recordings without piano accompaniment have no disadvantage and recordings with piano accompaniment have no advantage.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "4 pieces, also single movements, of free choice but of different style epochs and, if applicable, without piano accompaniment."
+          ]
+        },
+        "본오디션_프로그램": [
+          {
+            "머리글": "four complete works of four different styles",
+            "하위": [
+              "at least one work must be performed by heart"
+            ]
+          }
+        ]
+      },
+      "Junior Scholars": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video in the best possible recording quality, about 20 minutes, with the whole performance, it may be cut between movements, but not within one movement,",
+            "if no piano accompaniment is possible, the recording may be made without piano accompaniment; recordings without piano accompaniment have no disadvantage and recordings with piano accompaniment have no advantage.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "3 pieces, also single movements, of free choice but of different style epochs and, if applicable, without piano accompaniment."
+          ]
+        },
+        "본오디션_프로그램": [
+          "two works from at least two stylistic epochs",
+          "examination of instrumental technique"
+        ]
+      }
+    }
+  },
+  "트롬본": {
+    "_url": "https://www.hfm-berlin.de/en/application/our-study-programmes/trombone/",
+    "학제별": {
+      "Bachelor": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video in the best possible recording quality, about 20 minutes, with the whole performance, it may be cut between movements, but not within one movement,",
+            "if no piano accompaniment is possible, the recording may be made without piano accompaniment; recordings without piano accompaniment have no disadvantage and recordings with piano accompaniment have no advantage.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "3 pieces, also single movements, of free choice but of different style epochs and, if applicable, without piano accompaniment."
+          ]
+        },
+        "본오디션_프로그램": [
+          "presentation of three works of your choice from varying stylistic epochs",
+          "sight-reading"
+        ]
+      },
+      "Master": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video in the best possible recording quality, about 20 minutes, with the whole performance, it may be cut between movements, but not within one movement,",
+            "if no piano accompaniment is possible, the recording may be made without piano accompaniment; recordings without piano accompaniment have no disadvantage and recordings with piano accompaniment have no advantage.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "3 pieces, also single movements, of free choice but of different style epochs and, if applicable, without piano accompaniment."
+          ]
+        },
+        "본오디션_프로그램": [
+          "works of four different styles"
+        ]
+      },
+      "Konzertexamen": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video in the best possible recording quality, about 30 minutes, with the whole performance, it may be cut between movements, but not within one movement,",
+            "if no piano accompaniment is possible, the recording may be made without piano accompaniment; recordings without piano accompaniment have no disadvantage and recordings with piano accompaniment have no advantage.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "4 pieces, also single movements, of free choice but of different style epochs and, if applicable, without piano accompaniment."
+          ]
+        },
+        "본오디션_프로그램": [
+          {
+            "머리글": "four complete works of four different styles",
+            "하위": [
+              "at least one work must be performed by heart"
+            ]
+          }
+        ]
+      },
+      "Junior Scholars": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video in the best possible recording quality, about 20 minutes, with the whole performance, it may be cut between movements, but not within one movement,",
+            "if no piano accompaniment is possible, the recording may be made without piano accompaniment; recordings without piano accompaniment have no disadvantage and recordings with piano accompaniment have no advantage.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "3 pieces, also single movements, of free choice but of different style epochs and, if applicable, without piano accompaniment."
+          ]
+        },
+        "본오디션_프로그램": [
+          "two works from at least two stylistic epochs",
+          "examination of instrumental technique"
+        ]
+      }
+    }
+  },
+  "튜바": {
+    "_url": "https://www.hfm-berlin.de/en/application/our-study-programmes/tuba/",
+    "학제별": {
+      "Bachelor": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video in the best possible recording quality, about 20 minutes, with the whole performance, it may be cut between movements, but not within one movement,",
+            "if no piano accompaniment is possible, the recording may be made without piano accompaniment; recordings without piano accompaniment have no disadvantage and recordings with piano accompaniment have no advantage.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "3 pieces, also single movements, of free choice but of different style epochs and, if applicable, without piano accompaniment."
+          ]
+        },
+        "본오디션_프로그램": [
+          "presentation of three works of your choice from varying stylistic epochs",
+          "sight-reading"
+        ]
+      },
+      "Master": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video in the best possible recording quality, about 20 minutes, with the whole performance, it may be cut between movements, but not within one movement,",
+            "if no piano accompaniment is possible, the recording may be made without piano accompaniment; recordings without piano accompaniment have no disadvantage and recordings with piano accompaniment have no advantage.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "3 pieces, also single movements, of free choice but of different style epochs and, if applicable, without piano accompaniment."
+          ]
+        },
+        "본오디션_프로그램": [
+          "works of four different styles"
+        ]
+      },
+      "Konzertexamen": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video in the best possible recording quality, about 30 minutes, with the whole performance, it may be cut between movements, but not within one movement,",
+            "if no piano accompaniment is possible, the recording may be made without piano accompaniment; recordings without piano accompaniment have no disadvantage and recordings with piano accompaniment have no advantage.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "4 pieces, also single movements, of free choice but of different style epochs and, if applicable, without piano accompaniment."
+          ]
+        },
+        "본오디션_프로그램": [
+          {
+            "머리글": "four complete works of four different styles",
+            "하위": [
+              "at least one work must be performed by heart"
+            ]
+          }
+        ]
+      },
+      "Junior Scholars": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video in the best possible recording quality, about 20 minutes, with the whole performance, it may be cut between movements, but not within one movement,",
+            "if no piano accompaniment is possible, the recording may be made without piano accompaniment; recordings without piano accompaniment have no disadvantage and recordings with piano accompaniment have no advantage.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "3 pieces, also single movements, of free choice but of different style epochs and, if applicable, without piano accompaniment."
+          ]
+        },
+        "본오디션_프로그램": [
+          "two works from at least two stylistic epochs",
+          "examination of instrumental technique"
+        ]
+      }
+    }
+  },
+  "타악기": {
+    "_url": "https://www.hfm-berlin.de/en/application/our-study-programmes/percussion/",
+    "학제별": {
+      "Bachelor": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video of max. 10 minutes length, with the entire performance in the best possible recording quality",
+            "No cuts may be made within a movement/piece.",
+            "The videos must not be older than one year."
+          ],
+          "레파토리_요건": [
+            "The pieces shall be chosen in accordance with the detailed requirements for the audition exam."
+          ]
+        },
+        "본오디션_프로그램": [
+          "Snare drum: an étude (with rolls) of medium difficulty (e.g. Knauer, Fink, Wagner, Goldenberg)",
+          "Xylophone: an étude for two mallets of medium difficulty (e.g. Goldenberg, Delecluse)",
+          "Mallet: a solo piece of medium difficulty with four mallets on vibraphone or",
+          "Marimba piece of your choice (e.g. M. Peters, K. Abe)",
+          "Timpani: an étude or solo piece of your choice for two to four timpani (e.g. J. Beck, Krüger, Keune)"
+        ]
+      },
+      "Master": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video of max. 20 minutes length, with the entire performance in the best possible recording quality",
+            "No cuts may be made within a movement/piece.",
+            "The videos must not be older than one year."
+          ],
+          "레파토리_요건": [
+            "The pieces shall be chosen in accordance with the detailed requirements for the audition exam."
+          ]
+        },
+        "본오디션_프로그램": [
+          "one marimba work for four mallets",
+          "one timpani solo piece",
+          "one piece for setup",
+          "one piece for snare drum",
+          "one piece of choice (drum kit or vibraphone)"
+        ]
+      },
+      "Konzertexamen": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video of max. 25 minutes length, with the entire performance in the best possible recording quality",
+            "No cuts may be made within a movement/piece.",
+            "The videos must not be older than one year."
+          ],
+          "레파토리_요건": [
+            "The pieces shall be chosen in accordance with the detailed requirements for the audition exam."
+          ]
+        },
+        "본오디션_프로그램": [
+          {
+            "머리글": "four works on four different instruments (at least one work must be performed by heart):",
+            "하위": [
+              "marimba work for four drumsticks",
+              "piece for Set Up",
+              "solo piece for timpani",
+              "piece for snare drum",
+              "alternative: Drumset, vibraphone or one piece with electronics"
+            ]
+          }
+        ]
+      },
+      "Junior Scholars": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video of max. 5 minutes length, with the entire performance",
+            "in the best possible recording quality",
+            "No cuts may be made within a movement/piece.",
+            "The videos must not be older than one year."
+          ],
+          "레파토리_요건": [
+            "The pieces shall be chosen in accordance with the detailed requirements for the audition exam."
+          ]
+        },
+        "본오디션_프로그램": [
+          "two works from at least two stylistic epochs",
+          "examination of instrumental technique"
+        ]
+      }
+    }
+  },
+  "피아노": {
+    "_url": "https://www.hfm-berlin.de/en/application/our-study-programmes/piano/",
+    "학제별": {
+      "Bachelor": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "The recordings must not be older than 1 year.",
+            "The applicants must always be fully visible in the picture, especially hands and feet should be clearly visible.",
+            "All pieces must be performed from memory.",
+            "Sound and image processing is not permitted."
+          ],
+          "레파토리_요건": [
+            "a baroque polyphonic work (e.g. J. S. Bach Preludes and Fugues from “The Well-Tempered Clavier”)",
+            "a movement of a classical sonata",
+            "a virtuosic étude"
+          ]
+        },
+        "본오디션_프로그램": [
+          {
+            "머리글": "four works from different stylistic eras, including",
+            "하위": [
+              "one polyphonic work (e.g. J. S. Bach Preludes and Fugues from “The Well-Tempered Clavier”)",
+              "one classical sonata",
+              "one representative romantic work",
+              "one work of the 20th or 21st century"
+            ]
+          },
+          "a virtuosic étude",
+          "sight-reading"
+        ]
+      },
+      "Master": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "The recordings must not be older than 1 year.",
+            "The applicants must always be fully visible in the picture, especially hands and feet should be clearly visible.",
+            "All pieces must be performed from memory.",
+            "Sound and image processing is not permitted."
+          ],
+          "레파토리_요건": [
+            "a baroque polyphonic work (e.g. J. S. Bach Preludes and Fugues from “The Well-Tempered Clavier”)",
+            "a movement of a classical sonata",
+            "a virtuosic étude"
+          ]
+        },
+        "본오디션_프로그램": [
+          {
+            "머리글": "at least four works from different stylistic eras, including",
+            "하위": [
+              "one polyphonic work (e.g. J. S. Bach Preludes and Fugues from “The Well-Tempered Clavier”)",
+              "one classical sonata (recommended is a sonata of three or four movements)",
+              "one representative romantic work or one work from the Classical Modernism",
+              "one work composed after 1950"
+            ]
+          },
+          "sight-reading"
+        ]
+      },
+      "Konzertexamen": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "The recordings must not be older than 1 year.",
+            "The applicants must always be fully visible in the picture, especially hands and feet should be clearly visible.",
+            "Sound and image processing is not permitted.",
+            "All works must be performed from memory, with the exception of the work after 1970.",
+            "Note that for requirements that specify a complete piece or work, all movements must be prepared and recorded."
+          ],
+          "레파토리_요건": [
+            {
+              "머리글": "Five representative, complete works of different style epochs, including",
+              "하위": [
+                "a work of the baroque period",
+                "a work of the classical period",
+                "a representative work of the romantic period",
+                "a work of classical modernism",
+                "a work composed after 1970"
+              ]
+            }
+          ]
+        },
+        "본오디션_프로그램": [
+          {
+            "머리글": "five representative complete works from different stylistic eras, including",
+            "하위": [
+              "one work from Baroque",
+              "one classical work",
+              "one representative romantic work",
+              "one work from Classical Modernism",
+              "one work composed after 1970"
+            ]
+          }
+        ]
+      },
+      "Junior Scholars": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "The recordings must not be older than 1 year.",
+            "The applicants must always be fully visible in the picture, especially hands and feet should be clearly visible.",
+            "All pieces must be performed from memory.",
+            "Sound and image processing is not permitted."
+          ],
+          "레파토리_요건": [
+            "1 work in accordance with the detailed requirements for the audition exam. and",
+            "1 etude"
+          ]
+        }
+      }
+    }
+  },
+  "리트반주(피아니스트)": {
+    "_url": "https://www.hfm-berlin.de/en/application/our-study-programmes/lied-interpretation-for-pianists/",
+    "학제별": {
+      "Master": {
+        "예선_muvac": {
+          "녹음_요건": [
+            {
+              "머리글": "Applicants upload the entire audition programme to muvac.",
+              "하위": [
+                "The two solo works (one work by Bach and one classical work, one movement each is sufficient) must be uploaded as video.",
+                "The ten Lieder of free choice must be uploaded as video or audio recording (with vocal partner), at least three Lieders must be a video recording."
+              ]
+            },
+            "Please note that singers will not be organised by the school."
+          ],
+          "레파토리_요건": [
+            "one work by Bach, preferably performed by heart",
+            "one classical work, preferably performed by heart",
+            "ten Lieder of different eras"
+          ]
+        },
+        "본오디션_프로그램": [
+          "one work by Bach, preferably performed by heart",
+          "one classical work, preferably performed by heart",
+          "ten Lieder of different eras"
+        ]
+      }
+    }
+  },
+  "실내악": {
+    "_url": "https://www.hfm-berlin.de/en/application/our-study-programmes/chamber-music/",
+    "학제별": {
+      "Master": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "A video with at least 30 minutes of music according to the repertoire requirements.",
+            "Each work should be complete and unedited.",
+            "Different works may be from different performances/recordings.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "At least two complete, sophisticated solo works from different stylistic periods (including at least one work by J.S. Bach or a classical sonata)."
+          ]
+        },
+        "본오디션_프로그램": [
+          "3 complete, demanding works from different stylistic periods.",
+          "At least one work must be either by J. S. Bach or from the Viennese Classical period.",
+          "The programme must include at least one representative work for piano solo.",
+          "The rest of the programme can be performed either as a soloist or together with an ensemble (duo or more)."
+        ]
+      },
+      "Konzertexamen": {
+        "본오디션_프로그램": [
+          "one work from Baroque or one classical work,",
+          "one romantic work,",
+          "one work from the 20th century and",
+          "one contemporary work from the last 30 years,"
+        ]
+      }
+    }
+  },
+  "성악": {
+    "_url": "https://www.hfm-berlin.de/en/application/our-study-programmes/voice/",
+    "학제별": {
+      "Bachelor": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "A total of three video recordings, uncut and recorded in one take, including two titles from the audition programme and the monologue in prose.",
+            "For applicants who are 22 years and older by 1 October 2026, one of the two titles must be an aria of Bach, Händel or Mozart.",
+            "The total length of the two titles must not exceed 10 minutes, the monologue in prose must not be longer than 2 minutes.",
+            "For all recordings the performance must be by heart (except for oratoria aria).",
+            "The recordings must not be cut or otherwise edited.",
+            "The recordings may be made and submitted with either live or playback accompaniment or a cappella. Whether or how it is accompanied is not included in the Commission's assessment.",
+            "The applicants need to be fully seen in the recording. The recordings should be in a quality that allows the observation of facial expressions, gestures and mouth/jaw.",
+            "In Da Capo Arias the repetition of part A should be dispensed with.",
+            "In case that ornaments are intended for the repetition, part B plus part A may be submitted with ornaments.",
+            "In arias preludes and postludes may be shortened."
+          ],
+          "레파토리_요건": [
+            "At least 1 work must be in German.",
+            "Arias from oratorios may be sung by notes.",
+            "Arie antiche are considered to be arias. The Composizione da Camera by Bellini, Donizetti and Verdi are considered as lieds.",
+            "For applicants who are 22 years and older by 1 October 2026, one of the two titles must be an aria of Bach, Handel or Mozart."
+          ]
+        },
+        "본오디션_프로그램": [
+          {
+            "머리글": "As part of the examination programme, applicants must prepare two arias and two songs of different styles, characters, languages and eras to perform from memory.",
+            "하위": [
+              "Arie Antiche are considered arias. The Composizione da Camera by Bellini, Donizetti and Verdi are considered songs.",
+              "At least one of the works must be in German.",
+              "For applicants aged 22 and over: one of the arias must be by Bach, Handel or Mozart."
+            ]
+          },
+          "A monologue from a play, performed from memory in German. The recitation should demonstrate the applicant's artistic presentation skills. The duration of the performance should be approximately 2 minutes."
+        ]
+      },
+      "Master": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "A total of five video recordings, uncut and recorded in one take, including four titles from the audition programme and the monologue in prose.",
+            "The music titles must be 2 arias and 2 songs.",
+            "For applicants who are 22 years and older by 01 October 2026, one of the four titles must be an aria of Bach, Handel or Mozart.",
+            "The total length of the 4 titles must not exceed 15 minutes, the monologue in prose must not be longer than 2 minutes.",
+            "For all recordings the performance must be by heart (except for oratoria arias).",
+            "The recordings must not be cut or otherwise edited.",
+            "The recordings may be made and submitted with either live or playback accompaniment. How it is accompanied is not included in the Commission's assessment.",
+            "The applicants need to be fully seen in the recording. The recordings should be in a quality that allows the observation of facial expressions, gestures and mouth/jaw.",
+            "In Da Capo Arias the repetition of part A should be dispensed with. In case that ornaments are intended for the repetition, part B plus part A may be submitted with ornaments.",
+            "In arias preludes and postludes may be shortened."
+          ]
+        },
+        "본오디션_프로그램": [
+          {
+            "머리글": "Performance by heart of four arias (at least one of which must be recitative) and four Lieder of different styles, characters, languages and eras.",
+            "하위": [
+              "at least two titles must be in German",
+              "oratorio arias may be performed with notes",
+              "Arie antiche are considered to be arias. The compositions of Camera von Bellini, Donizetti and Verdi are considered as lieds.",
+              "for applicants over 22 years: one aria must be a work of Bach, Handel or Mozart"
+            ]
+          },
+          "A monologue from a play recited from memory in German. The recitation should demonstrate the applicant's artistic presentation skills and last approximately 2 minutes."
+        ]
+      },
+      "Konzertexamen": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "For all recordings, the performance must be by heart (except for oratorio arias).",
+            "The recordings may not be cut or otherwise edited.",
+            "The nine video recordings requested by the Commission must be recorded with live accompaniment.",
+            "The applicants need to be fully seen in the recording. The recordings should be in a quality that allows the observation of facial expressions, gestures and mouth/jaw.",
+            "In Da Capo Arias the repetition of part A should be dispensed with. In case that ornaments are intended for the repetition, part B plus part A may be submitted with ornaments.",
+            "In arias preludes and postludes may be shortened."
+          ],
+          "레파토리_요건": [
+            "The linked videos must be 3 arias and 6 songs of different styles, characters, languages and periods from the examination programme."
+          ]
+        },
+        "본오디션_프로그램": [
+          {
+            "머리글": "five arias",
+            "하위": [
+              "at least one aria with recitative"
+            ]
+          },
+          "ten Lieder from at least three eras, in three languages and of different styles"
+        ]
+      },
+      "Junior Scholars": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "The recordings must not be cut or otherwise edited.",
+            "The applicants need to be fully seen in the recording. The recordings should be in a quality that allows the observation of facial expressions, gestures and mouth/jaw."
+          ],
+          "레파토리_요건": [
+            "2 titles of free choice"
+          ]
+        },
+        "본오디션_프로그램": [
+          "two works from at least two stylistic epochs",
+          "examination of vocal technique"
+        ]
+      }
+    }
+  },
+  "음악극연출": {
+    "_url": "https://www.hfm-berlin.de/en/application/our-study-programmes/music-theatre-direction/",
+    "학제별": {}
+  },
+  "드라마투르기": {
+    "_url": "https://www.hfm-berlin.de/en/application/our-study-programmes/production-dramaturgy-for-music-theatre/",
+    "학제별": {}
+  },
+  "작곡": {
+    "_url": "https://www.hfm-berlin.de/en/application/our-study-programmes/composition/",
+    "학제별": {
+      "Bachelor": {
+        "예선_muvac": {
+          "레파토리_요건": [
+            "Several own compositions with varying instrumentation in the form of written, fixed scores",
+            "Audio- /visual recordings of own works"
+          ]
+        },
+        "본오디션_프로그램": [
+          "presentation of several compositions with varying instrumentation in the form of written, fixed scores, which must be submitted with the application. An additional presentation of sound and/or video recording of own works (also to be submitted with application documents) is also possible",
+          "demonstration of general musical ability (see compulsory subjects compositional technique and ear training)",
+          {
+            "머리글": "ear training oral",
+            "하위": [
+              "repeat (sing) short melodic passages heard",
+              "beat a notated rhythm with ties and/or syncopation",
+              "determine and sing major and minor scales as well as modal scales (ascending and descending)",
+              "repeat, determine and sing intervals in an octave (ascending and descending)",
+              "repeat, determine and sing triads and dominant seventh chords with inversions (ascending and descending)",
+              "repeat, determine and sing other diatonic 4-tone chords and dominant ninth chords",
+              "repeat (sing) dissonant triads and 4-note chords",
+              "sight-read (sing) a choir part of medium difficulty in treble clef and/or bass clef"
+            ]
+          },
+          "elementary knowledge of organology",
+          "knowledge of important historical and contemporary musical works"
+        ]
+      },
+      "Master": {
+        "예선_muvac": {
+          "레파토리_요건": [
+            "Several own compositions with varying instrumentation in the form of written, fixed scores",
+            "Audio- /visual recordings of own works"
+          ]
+        }
+      }
+    }
+  },
+  "화성법·대위법": {
+    "_url": "https://www.hfm-berlin.de/en/application/our-study-programmes/historical-and-contemporary-compositional-technique/",
+    "학제별": {
+      "Bachelor": {
+        "예선_muvac": {
+          "레파토리_요건": [
+            "several own reworkings or arrangements of varying orchestration and compositional technique in written, fixed scores",
+            "own compositional works"
+          ]
+        },
+        "본오디션_프로그램": [
+          "several own reworkings or arrangements of varying orchestration and compositional technique in written, fixed scores",
+          "the additional submission of own compositions is preferable"
+        ]
+      },
+      "Master": {
+        "예선_muvac": {
+          "레파토리_요건": [
+            "several own reworkings or arrangements of varying orchestration and compositional technique in written, fixed scores",
+            "own compositional works"
+          ]
+        },
+        "본오디션_프로그램": [
+          "several own reworkings or arrangements of varying orchestration and compositional technique in written, fixed scores",
+          "the additional submission of own compositions is preferable"
+        ]
+      }
+    }
+  },
+  "전자음악": {
+    "_url": "https://www.hfm-berlin.de/en/application/our-study-programmes/electroacoustic-music/",
+    "학제별": {
+      "Master": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "at least three meaningful own works."
+          ],
+          "레파토리_요건": [
+            "several own compositions with various instrumentations in the form of written fixed scores and / or",
+            "audio-/video recordings of own works and / or",
+            "documentation of own sound installations or similar and/or",
+            "documentation of other own intermedia artworks with substantial electroacoustic elements"
+          ]
+        },
+        "본오디션_프로그램": [
+          {
+            "머리글": "To be submitted with the application:",
+            "하위": [
+              "several own compositions with various instrumentations in the form of written fixed scores or as audio or video recordings of own works and/or",
+              "documentation of own sound installations or similar and/or",
+              "documentation of other own intermedia artworks with substantial electroacoustic elements"
+            ]
+          },
+          "Proof of a foundation of knowledge in the use of electroacoustic instruments and/or music software and/or other electroacoustic sound creating devices",
+          "Knowledge of important electroacoustic artworks of the past and present"
+        ]
+      }
+    }
+  },
+  "오케스트라지휘": {
+    "_url": "https://www.hfm-berlin.de/en/application/our-study-programmes/orchestra-conducting/",
+    "학제별": {
+      "Bachelor": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video per work of about 5 minutes length in the best possible recording quality, also rehearsal or concert excerpts.",
+            "The recordings should be recorded from the orchestra’s perspective.",
+            "One video per work with instrumental recordings.",
+            "No cuts may be made within a movement/piece.",
+            "The videos must not be older than one year and may contain works from the prepared examination programme."
+          ],
+          "레파토리_요건": [
+            "Conducting: At least 2 different works from any repertoire of classical, romantic and classical modern music,",
+            "Instrumental recordings: Interpretation of 2 works of different styles, one of them classical, on the piano, an orchestra instrument or singing."
+          ]
+        }
+      },
+      "Master": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video per work of about 5 minutes length in the best possible recording quality, also rehearsal or concert excerpts.",
+            "The recordings should be recorded from the orchestra’s perspective.",
+            "One video of the instrumental recordings.",
+            "No cuts may be made within a movement/piece.",
+            "The videos must not be older than one year and may contain works from the prepared examination programme."
+          ],
+          "레파토리_요건": [
+            "Conducting: At least 2 different works from any repertoire of classical, romantic and classical modern music",
+            "Instrumental recordings: Interpretation of 2 works of different styles, one of them classical, on the piano, an orchestra instrument or singing"
+          ]
+        }
+      }
+    }
+  },
+  "합창지휘": {
+    "_url": "https://www.hfm-berlin.de/en/application/our-study-programmes/choir-conducting/",
+    "학제별": {
+      "Master": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "Video recordings in the best possible recording quality in accordance with the repertoire requirements below.",
+            "No cuts may be made within a movement/piece.",
+            "The videos must not be older than one year and may contain works from the prepared examination programme."
+          ],
+          "레파토리_요건": [
+            "Conducting: At least 2 different choral works from two different epochs (Renaissance, Baroque, Classical, Romantic or classical modern), a cappella or with instrumental accompaniment. Instrumental or vocal recording: performance of a work/movement on the piano or orchestral instrument or voice. Vocal recording: Performance of a self-selected (a capella or self-accompanied) vocal piece or choral part (the voice should be clearly audible on the video). Choral setting on the piano: any choral work of at least 4 voices (a cappella or with instrumental accompaniment), playing from the choral score or piano reduction."
+          ]
+        }
+      }
+    }
+  },
+  "코레페티션": {
+    "_url": "https://www.hfm-berlin.de/en/application/our-study-programmes/correpetition/",
+    "학제별": {
+      "Master": {
+        "예선_muvac": {
+          "녹음_요건": [
+            "One video or three individual videos according to the requirements of the repertoire.",
+            "The applicant must be clearly visible.",
+            "No cuts may be made within a movement/piece.",
+            "The videos must not be older than one year and may contain works from the prepared examination program."
+          ],
+          "레파토리_요건": [
+            "of a self-directed rehearsal with a singer/singers or instrumental soloists",
+            "of an opera scene (singing and playing)",
+            "of a solo work on the piano"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "run_at": "2026-05-02T15:28:58.926729",
+  "results": {
+    "total": 24,
+    "success": 24,
+    "changed": 0,
+    "failed": 0,
+    "skipped": 0
+  },
+  "changed": [],
+  "duration_sec": 84
+}

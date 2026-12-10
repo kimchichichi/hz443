@@ -1,0 +1,40 @@
+# Netlify 배포 시: Publish directory = dist (tools/build_public.sh 실행 후)
+[build]
+  command = "bash tools/build_public.sh"
+  publish = "dist"
+
+[[redirects]]
+  from = "/"
+  to = "/landing.html"
+  status = 200
+
+[[redirects]]
+  from = "/index.html"
+  to = "/landing.html"
+  status = 200
+
+# 없는 경로 → 커스텀 404 (맨 아래 유지)
+[[redirects]]
+  from = "/*"
+  to = "/404.html"
+  status = 404
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+    # 결제·외부 글꼴·PayPal·jsDelivr를 쓰는 정적 사이트용 기본 CSP (인라인 스크립트 허용)
+    Content-Security-Policy = "default-src 'self'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; object-src 'none'; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com https://cdn.jsdelivr.net data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.paypal.com https://www.sandbox.paypal.com https://unpkg.com https://cdn.jsdelivr.net; connect-src 'self' https://*.supabase.co https://www.paypal.com https://www.sandbox.paypal.com https://unpkg.com https://cdn.jsdelivr.net; frame-src https://www.paypal.com https://www.sandbox.paypal.com;"
+
+[[headers]]
+  for = "/universities.json"
+  [headers.values]
+    Cache-Control = "public, max-age=300"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"

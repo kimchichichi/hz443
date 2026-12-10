@@ -1,0 +1,1083 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>데이터 검수 대시보드 — 독일 음대 입시</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="apple-touch-icon" href="../favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script src="lucide.es2015.min.js" defer></script>
+
+<style>
+:root {
+  --teal-dark: #121E1E;
+  --teal: #2B4A4A;
+  --teal-mid: #3D6363;
+  --lavender: #DBCCE8;
+  --gray-light: #E5E5E5;
+  --off-white: #FAFAFA;
+  --white: #FFFFFF;
+  --ink: #121E1E;
+  --muted: rgba(43,74,74,0.58);
+  --border: rgba(43,74,74,0.16);
+  --border-strong: rgba(43,74,74,0.28);
+  --warn: #9A5A18;
+  --danger: #B84040;
+  --ok: #2E6B4A;
+  --radius-pill: 18px;
+  --sans: 'Inter', sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  min-height: 100vh;
+  background: var(--teal-dark);
+  color: var(--teal);
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+button, input, select { font: inherit; }
+
+.shell {
+  background: var(--off-white);
+  border: 2px solid var(--teal);
+  border-bottom: none;
+  border-radius: 24px 24px 0 0;
+  min-height: calc(100vh - 60px);
+  padding: 34px 50px 60px;
+}
+
+.inner {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 340px;
+  gap: 32px;
+  align-items: end;
+  margin-bottom: 28px;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.eyebrow::before {
+  content: "";
+  width: 32px;
+  height: 1px;
+  background: var(--border);
+}
+
+h1 {
+  max-width: 780px;
+  color: var(--teal);
+  font-size: clamp(38px, 5vw, 62px);
+  font-weight: 500;
+  line-height: 0.98;
+  letter-spacing: 0;
+}
+
+.lead {
+  max-width: 640px;
+  margin-top: 16px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.65;
+}
+.internal-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 18px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: rgba(184,64,64,0.09);
+  border: 1px solid rgba(184,64,64,0.18);
+  color: #8A3434;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.load-panel {
+  border: 1px solid var(--border);
+  background: var(--white);
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.load-panel.is-loaded {
+  border-color: rgba(46,107,74,0.34);
+  background: rgba(46,107,74,0.05);
+}
+
+.load-panel label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 44px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--teal);
+  background: var(--teal);
+  color: var(--off-white);
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.load-panel input { display: none; }
+
+.load-hint {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.status-line {
+  display: none;
+  margin-top: 10px;
+  color: var(--teal);
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.status-line.show { display: block; }
+.status-line.error { color: var(--danger); }
+
+.priority-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 240px;
+  gap: 16px;
+  align-items: start;
+  margin-bottom: 18px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--white);
+  padding: 18px;
+}
+
+.priority-kicker {
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.priority-title {
+  margin-top: 6px;
+  color: var(--teal);
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+.priority-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.priority-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 32px;
+  padding: 6px 11px;
+  border: 1px solid rgba(184,64,64,0.18);
+  border-radius: 999px;
+  background: rgba(184,64,64,0.08);
+  color: var(--danger);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.priority-chip button {
+  display: inline-flex;
+  align-items: center;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.priority-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.action-btn {
+  min-height: 40px;
+  padding: 0 14px;
+  border: 1px solid var(--teal);
+  border-radius: var(--radius-pill);
+  background: var(--white);
+  color: var(--teal);
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.action-btn.primary {
+  background: var(--teal);
+  color: var(--off-white);
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.metric.attention {
+  border-color: rgba(184,64,64,0.22);
+  background: linear-gradient(180deg, rgba(184,64,64,0.05), var(--white));
+}
+
+.metric {
+  min-height: 104px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--white);
+  padding: 16px;
+}
+
+.metric-label {
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.metric-value {
+  margin-top: 10px;
+  color: var(--teal);
+  font-size: 34px;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.metric-sub {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.toolbar {
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr) 170px 170px auto;
+  gap: 10px;
+  margin-bottom: 14px;
+  align-items: center;
+}
+
+.control {
+  min-height: 44px;
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  background: var(--white);
+  color: var(--teal);
+  padding: 0 16px;
+  outline: none;
+}
+
+.control:focus {
+  border-color: var(--teal);
+  box-shadow: 0 0 0 3px rgba(43,74,74,0.08);
+}
+
+.reset-btn {
+  min-height: 44px;
+  padding: 0 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  background: rgba(43,74,74,0.05);
+  color: var(--teal);
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.reset-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.list-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin: -2px 0 10px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.list-meta strong { color: var(--teal); }
+
+.panel {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--white);
+  overflow: hidden;
+}
+
+.table-head,
+.school-row {
+  display: grid;
+  grid-template-columns: 2fr 112px 112px 1.25fr 1.35fr;
+  gap: 12px;
+  align-items: start;
+}
+
+.table-head {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border);
+  background: rgba(43,74,74,0.04);
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.school-row {
+  padding: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.school-row.needs-work {
+  background: linear-gradient(90deg, rgba(184,64,64,0.05), rgba(255,255,255,0));
+}
+
+.school-row:last-child { border-bottom: none; }
+
+.school-name {
+  color: var(--teal);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.school-meta {
+  margin-top: 5px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.school-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.school-detail-btn {
+  width: 34px;
+  height: 34px;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  background: var(--white);
+  color: var(--teal);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+}
+
+.school-detail-btn:hover {
+  border-color: var(--border-strong);
+  background: rgba(43,74,74,0.05);
+}
+
+.row-detail {
+  grid-column: 1 / -1;
+  display: none;
+  margin-top: 2px;
+  padding: 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: rgba(43,74,74,0.035);
+}
+
+.school-row.open .row-detail { display: grid; }
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.detail-box {
+  min-height: 82px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--white);
+  padding: 12px;
+}
+
+.detail-label {
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.detail-value {
+  margin-top: 8px;
+  color: var(--teal);
+  font-size: 13px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.missing-list {
+  margin-top: 6px;
+  color: var(--danger);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 26px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.badge.ok { background: rgba(46,107,74,0.14); color: var(--ok); }
+.badge.warn { background: rgba(154,90,24,0.14); color: var(--warn); }
+.badge.danger { background: rgba(184,64,64,0.12); color: var(--danger); }
+.badge.muted { background: rgba(43,74,74,0.08); color: rgba(43,74,74,0.55); }
+
+.count-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 42px;
+  min-height: 32px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--teal);
+  font-size: 14px;
+  font-weight: 800;
+}
+.count-pill.null-high { background: rgba(184,64,64,0.1); border-color: rgba(184,64,64,0.3); color: #b84040; }
+.count-pill.null-med  { background: rgba(160,96,32,0.1);  border-color: rgba(160,96,32,0.25); color: #a06020; }
+.count-pill.null-ok   { background: rgba(43,120,80,0.1);  border-color: rgba(43,120,80,0.25); color: #1a6640; }
+
+/* 완성도 바 */
+.completion-bar-wrap { display: flex; align-items: center; gap: 6px; margin-top: 4px; }
+.completion-bar { flex: 1; height: 4px; background: rgba(43,74,74,0.1); border-radius: 2px; overflow: hidden; }
+.completion-fill { height: 100%; border-radius: 2px; transition: width 0.6s ease; }
+.completion-fill.high { background: #2db48d; }
+.completion-fill.med  { background: #E8A800; }
+.completion-fill.low  { background: #b84040; }
+.completion-pct { font-size: 10px; font-weight: 700; color: var(--muted); min-width: 28px; text-align: right; }
+
+.issue-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.issue-chip {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: rgba(154,90,24,0.12);
+  color: var(--warn);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.issue-chip.high {
+  background: rgba(184,64,64,0.12);
+  color: var(--danger);
+}
+
+.source-list {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.source-list a {
+  color: var(--teal);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(43,74,74,0.25);
+  overflow-wrap: anywhere;
+}
+
+.empty {
+  padding: 34px 18px;
+  color: var(--muted);
+  text-align: center;
+  font-size: 14px;
+}
+
+.unknown { color: rgba(43,74,74,0.48); font-size: 12px; }
+
+@media (max-width: 900px) {
+  .shell { padding: 26px 18px 44px; }
+  .hero { grid-template-columns: 1fr; }
+  .priority-panel { grid-template-columns: 1fr; }
+  .summary-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .toolbar { grid-template-columns: 1fr; }
+  .table-head { display: none; }
+  .school-row {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .detail-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 520px) {
+  h1 { font-size: 38px; }
+  .summary-grid { grid-template-columns: 1fr; }
+}
+
+</style>
+</head>
+<body>
+<script src="nav.js"></script>
+
+<main class="shell">
+  <div class="inner">
+    <section class="hero">
+      <div>
+        <div class="eyebrow">Private data review</div>
+        <h1>데이터가 어디서 비어 있는지 먼저 봅니다.</h1>
+        <p class="lead">이 화면은 공개 사용자용이 아니라 내부 검수용입니다. `universities.json`을 읽기만 하고 저장하지 않으며, null 필드와 출처 부족 항목을 학교별로 모아 보여줍니다.</p>
+        <div class="internal-badge">내부 검수 전용 · 원본 파일 저장 없음</div>
+      </div>
+      <div class="load-panel">
+        <label for="jsonFile"><i data-lucide="upload" size="17"></i> universities.json 불러오기</label>
+        <input id="jsonFile" type="file" accept="application/json,.json">
+        <p class="load-hint">브라우저 보안 때문에 파일은 직접 선택해야 합니다. 원본 파일은 수정되지 않습니다.</p>
+        <p id="loadStatus" class="status-line"></p>
+      </div>
+    </section>
+
+    <section class="summary-grid" aria-label="데이터 요약">
+      <article class="metric">
+        <div class="metric-label">전체 학교</div>
+        <div class="metric-value" id="metricTotal">-</div>
+        <div class="metric-sub" id="metricUpdated">파일 대기 중</div>
+      </article>
+      <article class="metric">
+        <div class="metric-label">확인됨</div>
+        <div class="metric-value" id="metricVerified">-</div>
+        <div class="metric-sub">data_status 기준</div>
+      </article>
+      <article class="metric">
+        <div class="metric-label">부분확인</div>
+        <div class="metric-value" id="metricPartial">-</div>
+        <div class="metric-sub">우선 검수 대상</div>
+      </article>
+      <article class="metric">
+        <div class="metric-label">총 null 필드</div>
+        <div class="metric-value" id="metricNulls">-</div>
+        <div class="metric-sub">학교 객체의 1단계 필드</div>
+      </article>
+      <article class="metric attention">
+        <div class="metric-label">핵심 누락 학교</div>
+        <div class="metric-value" id="metricCritical">-</div>
+        <div class="metric-sub">검수 우선순위</div>
+      </article>
+    </section>
+
+    <section class="priority-panel" aria-label="오늘의 검수 우선순위">
+      <div>
+        <div class="priority-kicker">Review queue</div>
+        <div class="priority-title" id="priorityTitle">파일을 불러오면 우선 검수 학교가 표시됩니다.</div>
+        <div class="priority-list" id="priorityList"></div>
+      </div>
+      <div class="priority-actions">
+        <button class="action-btn primary" id="showCriticalBtn" type="button" disabled>핵심 누락만 보기</button>
+        <button class="action-btn" id="showPartialBtn" type="button" disabled>부분확인만 보기</button>
+      </div>
+    </section>
+
+    <section class="toolbar" aria-label="검수 필터">
+      <input id="searchInput" class="control" type="search" placeholder="학교명, 도시, 누락 필드 검색" disabled>
+      <select id="statusFilter" class="control" disabled>
+        <option value="">상태 전체</option>
+        <option value="확인됨">확인됨</option>
+        <option value="부분확인">부분확인</option>
+        <option value="미확인">미확인</option>
+      </select>
+      <select id="issueFilter" class="control" disabled>
+        <option value="">이슈 전체</option>
+        <option value="missingCritical">핵심 필드 누락</option>
+        <option value="missingSource">출처 링크 부족</option>
+        <option value="noIssue">이슈 없음</option>
+      </select>
+      <button id="resetFilters" class="reset-btn" type="button" disabled>초기화</button>
+      <button id="csvExportBtn" class="reset-btn" type="button" disabled title="현재 필터 결과를 CSV로 저장" style="margin-left:auto;">
+        <i data-lucide="download" style="width:13px;height:13px;flex-shrink:0;" aria-hidden="true"></i> CSV 저장
+      </button>
+    </section>
+
+    <div class="list-meta" aria-live="polite">
+      <span id="resultCount">파일 대기 중</span>
+      <span id="activeFilterText">필터 없음</span>
+    </div>
+
+    <section class="panel" aria-label="학교별 검수 목록">
+      <div class="table-head">
+        <div>학교</div>
+        <div>상태</div>
+        <div>null</div>
+        <div>검수 포인트</div>
+        <div>출처</div>
+      </div>
+      <div id="reviewRows">
+        <div class="empty">`universities.json` 파일을 불러오면 검수 목록이 표시됩니다.</div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<script>
+// 검수 화면에서 중요하게 볼 1단계 필드 목록입니다.
+const CRITICAL_FIELDS = [
+  ['homepage', '홈페이지'],
+  ['bewerbung_url', '지원 URL'],
+  ['deadline_winter', '겨울 마감'],
+  ['deadline_summer', '여름 마감'],
+  ['audition_dates', '오디션 날짜'],
+  ['lang_level', '언어조건'],
+  ['lang_timing', '언어 제출시점'],
+  ['round1_type', '1차 전형'],
+  ['portal_type', '지원 플랫폼'],
+  ['fee', '지원비']
+];
+
+// 서비스 판단에 쓰지 않는 관리용 필드는 검수 누락 계산에서 제외합니다.
+const IGNORED_NULL_FIELDS = new Set(['fee_refundable']);
+
+let schools = [];
+let projectMeta = {};
+
+const els = {
+  file: document.getElementById('jsonFile'),
+  status: document.getElementById('loadStatus'),
+  rows: document.getElementById('reviewRows'),
+  search: document.getElementById('searchInput'),
+  statusFilter: document.getElementById('statusFilter'),
+  issueFilter: document.getElementById('issueFilter'),
+  total: document.getElementById('metricTotal'),
+  verified: document.getElementById('metricVerified'),
+  partial: document.getElementById('metricPartial'),
+  nulls: document.getElementById('metricNulls'),
+  critical: document.getElementById('metricCritical'),
+  updated: document.getElementById('metricUpdated'),
+  priorityTitle: document.getElementById('priorityTitle'),
+  priorityList: document.getElementById('priorityList'),
+  showCritical: document.getElementById('showCriticalBtn'),
+  showPartial: document.getElementById('showPartialBtn'),
+  reset: document.getElementById('resetFilters'),
+  resultCount: document.getElementById('resultCount'),
+  activeFilterText: document.getElementById('activeFilterText'),
+  loadPanel: document.querySelector('.load-panel')
+};
+
+function esc(value) {
+  return String(value ?? '').replace(/[&<>"']/g, ch => ({
+    '&': '&amp;',
+    '<': '&lt;',
+    '>': '&gt;',
+    '"': '&quot;',
+    "'": '&#39;'
+  })[ch]);
+}
+
+function isEmptyValue(value) {
+  return value === null || value === undefined || value === '';
+}
+
+function getNullFields(school) {
+  return Object.entries(school)
+    .filter(([key, value]) => value === null && !IGNORED_NULL_FIELDS.has(key))
+    .map(([key]) => key);
+}
+
+function getMissingCritical(school) {
+  return CRITICAL_FIELDS
+    .filter(([key]) => isEmptyValue(school[key]))
+    .map(([, label]) => label);
+}
+
+function getStatusClass(status) {
+  if (status === '확인됨') return 'ok';
+  if (status === '부분확인') return 'warn';
+  if (status === '미확인') return 'danger';
+  return 'muted';
+}
+
+function hasSourceLinks(school) {
+  const pdfCount = Array.isArray(school.pdf_links) ? school.pdf_links.filter(Boolean).length : 0;
+  return Boolean(school.homepage || school.bewerbung_url || pdfCount);
+}
+
+function getIssueType(school) {
+  if (getMissingCritical(school).length) return 'missingCritical';
+  if (!hasSourceLinks(school)) return 'missingSource';
+  return 'noIssue';
+}
+
+function getPriorityScore(school) {
+  const missingCritical = getMissingCritical(school).length;
+  const nullFields = getNullFields(school).length;
+  const statusPenalty = school.data_status === '부분확인' ? 4 : school.data_status === '미확인' ? 8 : 0;
+  const sourcePenalty = hasSourceLinks(school) ? 0 : 5;
+  return missingCritical * 10 + nullFields + statusPenalty + sourcePenalty;
+}
+
+function updateMetrics() {
+  const nullCount = schools.reduce((sum, school) => sum + getNullFields(school).length, 0);
+  const criticalCount = schools.filter(school => getIssueType(school) === 'missingCritical').length;
+  els.total.textContent = schools.length || '-';
+  els.verified.textContent = schools.filter(s => s.data_status === '확인됨').length || '0';
+  els.partial.textContent = schools.filter(s => s.data_status === '부분확인').length || '0';
+  els.nulls.textContent = nullCount || '0';
+  els.critical.textContent = criticalCount || '0';
+  els.updated.textContent = projectMeta.last_updated ? `마지막 업데이트 ${projectMeta.last_updated}` : '업데이트 날짜 미확인';
+}
+
+function updatePriorityQueue() {
+  if (!schools.length) {
+    els.priorityTitle.textContent = '파일을 불러오면 우선 검수 학교가 표시됩니다.';
+    els.priorityList.innerHTML = '';
+    return;
+  }
+
+  const queue = schools
+    .map(school => ({ school, score: getPriorityScore(school) }))
+    .filter(item => item.score > 0)
+    .sort((a, b) => b.score - a.score)
+    .slice(0, 5);
+
+  if (!queue.length) {
+    els.priorityTitle.textContent = '현재 우선 검수 이슈가 없습니다.';
+    els.priorityList.innerHTML = '<span class="badge ok">이슈 없음</span>';
+    return;
+  }
+
+  els.priorityTitle.textContent = `${queue[0].school.name}부터 확인하면 좋습니다.`;
+  els.priorityList.innerHTML = queue.map(({ school }) => `
+    <span class="priority-chip">
+      ${esc(school.name)}
+      <button type="button" data-jump-id="${esc(school.id)}">보기</button>
+    </span>
+  `).join('');
+}
+
+function buildIssueHtml(school) {
+  const missing = getMissingCritical(school);
+  const chips = [];
+
+  missing.forEach(label => chips.push(`<span class="issue-chip high">${esc(label)}</span>`));
+  if (!hasSourceLinks(school)) chips.push('<span class="issue-chip high">출처 링크 부족</span>');
+  if (!chips.length) chips.push('<span class="badge ok">이슈 없음</span>');
+
+  return `<div class="issue-list">${chips.join('')}</div>`;
+}
+
+function buildSourceHtml(school) {
+  const links = [];
+  if (school.homepage) links.push(`<a href="${esc(school.homepage)}" target="_blank" rel="noopener">홈페이지</a>`);
+  if (school.bewerbung_url) links.push(`<a href="${esc(school.bewerbung_url)}" target="_blank" rel="noopener">지원 페이지</a>`);
+  if (Array.isArray(school.pdf_links) && school.pdf_links.length) {
+    links.push(`${school.pdf_links.filter(Boolean).length}개 PDF`);
+  }
+  return links.length ? `<div class="source-list">${links.join(' · ')}</div>` : '<span class="unknown">미확인</span>';
+}
+
+function buildDetailHtml(school, nullFields) {
+  const missing = getMissingCritical(school);
+  const missingHtml = missing.length
+    ? `<div class="missing-list">${missing.map(item => `· ${esc(item)}`).join('<br>')}</div>`
+    : '<div class="detail-value">핵심 필드 누락 없음</div>';
+  const nullHtml = nullFields.length
+    ? `<div class="missing-list">${nullFields.map(item => `· ${esc(item)}`).join('<br>')}</div>`
+    : '<div class="detail-value">null 필드 없음</div>';
+  const sourceText = [
+    school.homepage ? `홈페이지: ${school.homepage}` : null,
+    school.bewerbung_url ? `지원: ${school.bewerbung_url}` : null,
+    Array.isArray(school.pdf_links) ? `PDF: ${school.pdf_links.filter(Boolean).length}개` : null
+  ].filter(Boolean).join('\n') || '출처 링크 미확인';
+
+  return `
+    <div class="row-detail">
+      <div class="detail-grid">
+        <div class="detail-box">
+          <div class="detail-label">핵심 누락</div>
+          ${missingHtml}
+        </div>
+        <div class="detail-box">
+          <div class="detail-label">null 필드</div>
+          ${nullHtml}
+        </div>
+        <div class="detail-box">
+          <div class="detail-label">원본 출처 메모</div>
+          <div class="detail-value">${esc(sourceText).replace(/\n/g, '<br>')}</div>
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+function getFilteredSchools() {
+  const query = els.search.value.trim().toLowerCase();
+  const status = els.statusFilter.value;
+  const issue = els.issueFilter.value;
+
+  return schools.filter(school => {
+    const nullFields = getNullFields(school).join(' ');
+    const missingLabels = getMissingCritical(school).join(' ');
+    const haystack = [school.name, school.name_de, school.city, nullFields, missingLabels].join(' ').toLowerCase();
+    const matchesQuery = !query || haystack.includes(query);
+    const matchesStatus = !status || school.data_status === status;
+    const matchesIssue = !issue || getIssueType(school) === issue;
+    return matchesQuery && matchesStatus && matchesIssue;
+  }).sort((a, b) => getPriorityScore(b) - getPriorityScore(a));
+}
+
+function updateListMeta(filtered) {
+  const active = [];
+  if (els.search.value.trim()) active.push(`검색 "${els.search.value.trim()}"`);
+  if (els.statusFilter.value) active.push(`상태 ${els.statusFilter.value}`);
+  if (els.issueFilter.value) {
+    const label = els.issueFilter.options[els.issueFilter.selectedIndex].textContent;
+    active.push(label);
+  }
+  els.resultCount.innerHTML = schools.length
+    ? `<strong>${filtered.length}</strong>개 표시 · 전체 ${schools.length}개`
+    : '파일 대기 중';
+  els.activeFilterText.textContent = active.length ? active.join(' · ') : '필터 없음';
+  els.reset.disabled = !schools.length || active.length === 0;
+}
+
+function renderRows() {
+  const filtered = getFilteredSchools();
+  updateListMeta(filtered);
+
+  if (!filtered.length) {
+    els.rows.innerHTML = '<div class="empty">조건에 맞는 학교가 없습니다.</div>';
+    return;
+  }
+
+  // 전체 필드 수 계산용 (완성도 퍼센트)
+  const TOTAL_FIELDS = 20;
+
+  els.rows.innerHTML = filtered.map(school => {
+    const nullFields = getNullFields(school);
+    const nullCount = nullFields.length;
+    const nullLabel = nullCount ? `${nullCount}` : '0';
+    const nullTitle = nullCount ? esc(nullFields.join(', ')) : 'null 필드 없음';
+    const needsWork = getIssueType(school) !== 'noIssue' ? 'needs-work' : '';
+    // null pill 색상
+    const nullClass = nullCount >= 8 ? 'null-high' : nullCount >= 3 ? 'null-med' : 'null-ok';
+    // 완성도 계산
+    const pct = Math.round(Math.max(0, (TOTAL_FIELDS - nullCount) / TOTAL_FIELDS * 100));
+    const fillClass = pct >= 80 ? 'high' : pct >= 50 ? 'med' : 'low';
+    return `
+      <article class="school-row ${needsWork}" data-school-id="${esc(school.id)}">
+        <div>
+          <div class="school-top">
+            <div>
+              <div class="school-name">${esc(school.name || '학교명 미확인')}</div>
+              <div class="school-meta">${esc(school.name_de || '독일어명 미확인')} · ${esc(school.city || '도시 미확인')}</div>
+              <div class="completion-bar-wrap">
+                <div class="completion-bar"><div class="completion-fill ${fillClass}" style="width:${pct}%"></div></div>
+                <span class="completion-pct">${pct}%</span>
+              </div>
+            </div>
+            <button class="school-detail-btn" type="button" aria-label="상세 보기" data-toggle-detail="${esc(school.id)}">
+              <i data-lucide="chevron-down" size="17"></i>
+            </button>
+          </div>
+        </div>
+        <div><span class="badge ${getStatusClass(school.data_status)}">${esc(school.data_status || '미확인')}</span></div>
+        <div><span class="count-pill ${nullClass}" title="${nullTitle}">${nullLabel}</span></div>
+        <div>${buildIssueHtml(school)}</div>
+        <div>${buildSourceHtml(school)}</div>
+        ${buildDetailHtml(school, nullFields)}
+      </article>
+    `;
+  }).join('');
+  if (window.lucide) window.lucide.createIcons();
+}
+
+function setControlsEnabled(enabled) {
+  [els.search, els.statusFilter, els.issueFilter, els.showCritical, els.showPartial].forEach(el => {
+    el.disabled = !enabled;
+  });
+  els.reset.disabled = true;
+  const csvBtn = document.getElementById('csvExportBtn');
+  if (csvBtn) csvBtn.disabled = !enabled;
+}
+
+// ── CSV 내보내기 ──
+function exportCSV() {
+  const filtered = getFilteredSchools();
+  const headers = ['학교명', '독일어명', '도시', '상태', 'null수', '겨울마감', '여름마감', '언어조건', '1차전형', '지원비'];
+  const rows = filtered.map(s => [
+    s.name || '',
+    s.name_de || '',
+    s.city || '',
+    s.data_status || '',
+    getNullFields(s).length,
+    s.deadline_winter || '',
+    s.deadline_summer || '',
+    s.lang_level || '',
+    s.round1_type || '',
+    s.fee || ''
+  ].map(v => `"${String(v).replace(/"/g,'""')}"`).join(','));
+  const csv = '﻿' + [headers.join(','), ...rows].join('\n');
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8;' }));
+  a.download = 'universities_review.csv';
+  a.click();
+}
+document.getElementById('csvExportBtn').addEventListener('click', exportCSV);
+
+function showStatus(message, type) {
+  els.status.textContent = message;
+  els.status.className = `status-line show${type === 'error' ? ' error' : ''}`;
+}
+
+async function handleFile(file) {
+  try {
+    const text = await file.text();
+    const data = JSON.parse(text);
+    applyData(data);
+    showStatus(`${file.name} 로드 완료 · ${schools.length}개 학교`, 'ok');
+  } catch (err) {
+    resetDataState();
+    showStatus(`로드 실패: ${err.message}`, 'error');
+  }
+}
+
+function applyData(data) {
+  if (!Array.isArray(data.universities)) {
+    throw new Error('universities 배열을 찾을 수 없습니다.');
+  }
+  projectMeta = data;
+  schools = data.universities;
+  els.loadPanel.classList.add('is-loaded');
+  setControlsEnabled(true);
+  updateMetrics();
+  updatePriorityQueue();
+  renderRows();
+}
+
+function resetDataState() {
+  projectMeta = {};
+  schools = [];
+  els.loadPanel.classList.remove('is-loaded');
+  setControlsEnabled(false);
+  updateMetrics();
+  updatePriorityQueue();
+  updateListMeta([]);
+  els.rows.innerHTML = '<div class="empty">JSON을 읽지 못했습니다. 파일 형식을 확인해 주세요.</div>';
+}
+
+async function autoLoadData() {
+  try {
+    const response = await fetch('./universities.json', { cache: 'no-store' });
+    if (!response.ok) throw new Error('자동 로드 실패');
+    applyData(await response.json());
+    showStatus(`universities.json 자동 로드 완료 · ${schools.length}개 학교`, 'ok');
+  } catch (err) {
+    showStatus('자동 로드가 막히면 위 버튼으로 universities.json을 직접 선택해 주세요.', 'ok');
+  }
+}
+
+els.file.addEventListener('change', event => {
+  const file = event.target.files && event.target.files[0];
+  if (file) handleFile(file);
+});
+
+[els.search, els.statusFilter, els.issueFilter].forEach(el => {
+  el.addEventListener('input', renderRows);
+});
+
+els.reset.addEventListener('click', () => {
+  els.search.value = '';
+  els.statusFilter.value = '';
+  els.issueFilter.value = '';
+  renderRows();
+});
+
+els.showCritical.addEventListener('click', () => {
+  els.issueFilter.value = 'missingCritical';
+  els.statusFilter.value = '';
+  renderRows();
+});
+
+els.showPartial.addEventListener('click', () => {
+  els.statusFilter.value = '부분확인';
+  els.issueFilter.value = '';
+  renderRows();
+});
+
+els.priorityList.addEventListener('click', event => {
+  const btn = event.target.closest('button[data-jump-id]');
+  if (!btn) return;
+  const row = document.querySelector(`[data-school-id="${CSS.escape(btn.dataset.jumpId)}"]`);
+  if (row) {
+    row.classList.add('open');
+    row.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+});
+
+els.rows.addEventListener('click', event => {
+  const btn = event.target.closest('button[data-toggle-detail]');
+  if (!btn) return;
+  const row = btn.closest('.school-row');
+  row.classList.toggle('open');
+});
+
+
+document.addEventListener('DOMContentLoaded', () => {
+  if (window.lucide) window.lucide.createIcons();
+  autoLoadData();
+});
+</script>
+</body>
+</html>

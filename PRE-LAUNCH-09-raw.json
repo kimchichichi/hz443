@@ -1,0 +1,2408 @@
+[
+  {
+    "viewport": "Mobile",
+    "w": 375,
+    "h": 812,
+    "page": "landing.html",
+    "clientW": 375,
+    "scrollW": 375,
+    "overflowX": false,
+    "overflowEls": [
+      {
+        "tag": "DIV",
+        "cls": "hc-detail",
+        "right": 766
+      },
+      {
+        "tag": "DIV",
+        "cls": "hc-detail-hd",
+        "right": 766
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "hc-detail-back",
+        "right": 455
+      },
+      {
+        "tag": "svg",
+        "cls": "[object SVGAnimatedString]",
+        "right": 440
+      },
+      {
+        "tag": "path",
+        "cls": "[object SVGAnimatedString]",
+        "right": 437
+      },
+      {
+        "tag": "SPAN",
+        "cls": "hc-detail-title",
+        "right": 512
+      }
+    ],
+    "smallTaps": [],
+    "clippedText": [],
+    "pillish": 0,
+    "roleHints": {
+      "hasHero": true,
+      "hasTable": false,
+      "hasDday": true,
+      "hasPaper": false,
+      "hasDocMain": false
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0px",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Mobile",
+    "w": 375,
+    "h": 812,
+    "page": "search.html",
+    "clientW": 375,
+    "scrollW": 375,
+    "overflowX": false,
+    "overflowEls": [],
+    "smallTaps": [
+      {
+        "t": "다른 악기 고르기",
+        "w": 83,
+        "h": 15
+      },
+      {
+        "t": "조건을 잘 모르겠어요",
+        "w": 105,
+        "h": 15
+      }
+    ],
+    "clippedText": [],
+    "pillish": 41,
+    "roleHints": {
+      "hasHero": false,
+      "hasTable": true,
+      "hasDday": false,
+      "hasPaper": false,
+      "hasDocMain": false
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0px",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Mobile",
+    "w": 375,
+    "h": 812,
+    "page": "cv.html",
+    "clientW": 375,
+    "scrollW": 375,
+    "overflowX": false,
+    "overflowEls": [
+      {
+        "tag": "ASIDE",
+        "cls": "cv-editor-panel",
+        "right": 556
+      },
+      {
+        "tag": "DIV",
+        "cls": "cv-panel-head",
+        "right": 554
+      },
+      {
+        "tag": "DIV",
+        "cls": "cv-panel-brand",
+        "right": 536
+      },
+      {
+        "tag": "DIV",
+        "cls": "",
+        "right": 536
+      },
+      {
+        "tag": "DIV",
+        "cls": "cv-mobile-current-title",
+        "right": 536
+      },
+      {
+        "tag": "DIV",
+        "cls": "",
+        "right": 536
+      }
+    ],
+    "smallTaps": [
+      {
+        "t": "예시 보기",
+        "w": 44,
+        "h": 14
+      },
+      {
+        "t": "증명사진 넣기",
+        "w": 253,
+        "h": 30
+      }
+    ],
+    "clippedText": [
+      {
+        "t": "입시 서류 초안",
+        "sw": 169,
+        "cw": 1,
+        "cls": "sr-only"
+      }
+    ],
+    "pillish": 0,
+    "roleHints": {
+      "hasHero": false,
+      "hasTable": false,
+      "hasDday": false,
+      "hasPaper": true,
+      "hasDocMain": false
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0px",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Mobile",
+    "w": 375,
+    "h": 812,
+    "page": "dashboard.html",
+    "clientW": 375,
+    "scrollW": 375,
+    "overflowX": false,
+    "overflowEls": [],
+    "smallTaps": [
+      {
+        "t": "+ 추가",
+        "w": 28,
+        "h": 36
+      }
+    ],
+    "clippedText": [],
+    "pillish": 19,
+    "roleHints": {
+      "hasHero": false,
+      "hasTable": false,
+      "hasDday": true,
+      "hasPaper": false,
+      "hasDocMain": false
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Mobile",
+    "w": 375,
+    "h": 812,
+    "page": "guides/index.html",
+    "clientW": 375,
+    "scrollW": 375,
+    "overflowX": false,
+    "overflowEls": [],
+    "smallTaps": [],
+    "clippedText": [],
+    "pillish": 0,
+    "roleHints": {
+      "hasHero": true,
+      "hasTable": false,
+      "hasDday": true,
+      "hasPaper": false,
+      "hasDocMain": false
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0px",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Mobile",
+    "w": 375,
+    "h": 812,
+    "page": "impressum.html",
+    "clientW": 375,
+    "scrollW": 415,
+    "overflowX": true,
+    "overflowEls": [
+      {
+        "tag": "FOOTER",
+        "cls": "site-legal-footer",
+        "right": 415
+      },
+      {
+        "tag": "P",
+        "cls": "slf-meta",
+        "right": 395
+      },
+      {
+        "tag": "NAV",
+        "cls": "slf-links",
+        "right": 395
+      },
+      {
+        "tag": "NAV",
+        "cls": "brand-tabbar",
+        "right": 415
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "right": 407
+      }
+    ],
+    "smallTaps": [],
+    "clippedText": [],
+    "pillish": 0,
+    "roleHints": {
+      "hasHero": false,
+      "hasTable": false,
+      "hasDday": false,
+      "hasPaper": false,
+      "hasDocMain": true
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0px",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Mobile",
+    "w": 375,
+    "h": 812,
+    "page": "privacy.html",
+    "clientW": 375,
+    "scrollW": 415,
+    "overflowX": true,
+    "overflowEls": [
+      {
+        "tag": "FOOTER",
+        "cls": "site-legal-footer",
+        "right": 415
+      },
+      {
+        "tag": "P",
+        "cls": "slf-meta",
+        "right": 395
+      },
+      {
+        "tag": "NAV",
+        "cls": "slf-links",
+        "right": 395
+      },
+      {
+        "tag": "NAV",
+        "cls": "brand-tabbar",
+        "right": 415
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "right": 407
+      }
+    ],
+    "smallTaps": [],
+    "clippedText": [],
+    "pillish": 0,
+    "roleHints": {
+      "hasHero": false,
+      "hasTable": false,
+      "hasDday": false,
+      "hasPaper": false,
+      "hasDocMain": true
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0px",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Mobile",
+    "w": 375,
+    "h": 812,
+    "page": "glossary.html",
+    "clientW": 375,
+    "scrollW": 375,
+    "overflowX": false,
+    "overflowEls": [],
+    "smallTaps": [
+      {
+        "t": "Anschreiben 저장",
+        "w": 29,
+        "h": 28
+      },
+      {
+        "t": "Anschreiben 복사",
+        "w": 29,
+        "h": 28
+      },
+      {
+        "t": "Motivationsschreiben",
+        "w": 126,
+        "h": 23
+      },
+      {
+        "t": "예시 문장",
+        "w": 60,
+        "h": 13
+      },
+      {
+        "t": "Aufnahmeprüfung 저장",
+        "w": 29,
+        "h": 28
+      },
+      {
+        "t": "Aufnahmeprüfung 복사",
+        "w": 29,
+        "h": 28
+      },
+      {
+        "t": "Eignungsprüfung",
+        "w": 104,
+        "h": 23
+      },
+      {
+        "t": "예시 문장",
+        "w": 60,
+        "h": 13
+      }
+    ],
+    "clippedText": [],
+    "pillish": 73,
+    "roleHints": {
+      "hasHero": true,
+      "hasTable": false,
+      "hasDday": true,
+      "hasPaper": false,
+      "hasDocMain": true
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0px",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Mobile Large",
+    "w": 430,
+    "h": 932,
+    "page": "landing.html",
+    "clientW": 430,
+    "scrollW": 430,
+    "overflowX": false,
+    "overflowEls": [
+      {
+        "tag": "DIV",
+        "cls": "hc-detail",
+        "right": 866
+      },
+      {
+        "tag": "DIV",
+        "cls": "hc-detail-hd",
+        "right": 866
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "hc-detail-back",
+        "right": 510
+      },
+      {
+        "tag": "svg",
+        "cls": "[object SVGAnimatedString]",
+        "right": 495
+      },
+      {
+        "tag": "path",
+        "cls": "[object SVGAnimatedString]",
+        "right": 492
+      },
+      {
+        "tag": "SPAN",
+        "cls": "hc-detail-title",
+        "right": 567
+      }
+    ],
+    "smallTaps": [],
+    "clippedText": [],
+    "pillish": 0,
+    "roleHints": {
+      "hasHero": true,
+      "hasTable": false,
+      "hasDday": true,
+      "hasPaper": false,
+      "hasDocMain": false
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0px",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Mobile Large",
+    "w": 430,
+    "h": 932,
+    "page": "search.html",
+    "clientW": 430,
+    "scrollW": 430,
+    "overflowX": false,
+    "overflowEls": [],
+    "smallTaps": [
+      {
+        "t": "다른 악기 고르기",
+        "w": 83,
+        "h": 15
+      },
+      {
+        "t": "조건을 잘 모르겠어요",
+        "w": 105,
+        "h": 15
+      }
+    ],
+    "clippedText": [],
+    "pillish": 41,
+    "roleHints": {
+      "hasHero": false,
+      "hasTable": true,
+      "hasDday": false,
+      "hasPaper": false,
+      "hasDocMain": false
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0px",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Mobile Large",
+    "w": 430,
+    "h": 932,
+    "page": "cv.html",
+    "clientW": 430,
+    "scrollW": 430,
+    "overflowX": false,
+    "overflowEls": [
+      {
+        "tag": "ASIDE",
+        "cls": "cv-editor-panel",
+        "right": 556
+      },
+      {
+        "tag": "DIV",
+        "cls": "cv-panel-head",
+        "right": 554
+      },
+      {
+        "tag": "DIV",
+        "cls": "cv-panel-brand",
+        "right": 536
+      },
+      {
+        "tag": "DIV",
+        "cls": "",
+        "right": 536
+      },
+      {
+        "tag": "DIV",
+        "cls": "cv-mobile-current-title",
+        "right": 536
+      },
+      {
+        "tag": "DIV",
+        "cls": "",
+        "right": 536
+      }
+    ],
+    "smallTaps": [
+      {
+        "t": "예시 보기",
+        "w": 44,
+        "h": 14
+      },
+      {
+        "t": "증명사진 넣기",
+        "w": 253,
+        "h": 30
+      }
+    ],
+    "clippedText": [
+      {
+        "t": "입시 서류 초안",
+        "sw": 169,
+        "cw": 1,
+        "cls": "sr-only"
+      }
+    ],
+    "pillish": 0,
+    "roleHints": {
+      "hasHero": false,
+      "hasTable": false,
+      "hasDday": false,
+      "hasPaper": true,
+      "hasDocMain": false
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0px",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Mobile Large",
+    "w": 430,
+    "h": 932,
+    "page": "dashboard.html",
+    "clientW": 430,
+    "scrollW": 430,
+    "overflowX": false,
+    "overflowEls": [],
+    "smallTaps": [
+      {
+        "t": "+ 추가",
+        "w": 28,
+        "h": 36
+      }
+    ],
+    "clippedText": [],
+    "pillish": 19,
+    "roleHints": {
+      "hasHero": false,
+      "hasTable": false,
+      "hasDday": true,
+      "hasPaper": false,
+      "hasDocMain": false
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Mobile Large",
+    "w": 430,
+    "h": 932,
+    "page": "guides/index.html",
+    "clientW": 430,
+    "scrollW": 430,
+    "overflowX": false,
+    "overflowEls": [],
+    "smallTaps": [],
+    "clippedText": [],
+    "pillish": 0,
+    "roleHints": {
+      "hasHero": true,
+      "hasTable": false,
+      "hasDday": true,
+      "hasPaper": false,
+      "hasDocMain": false
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0px",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Mobile Large",
+    "w": 430,
+    "h": 932,
+    "page": "impressum.html",
+    "clientW": 430,
+    "scrollW": 471,
+    "overflowX": true,
+    "overflowEls": [
+      {
+        "tag": "FOOTER",
+        "cls": "site-legal-footer",
+        "right": 470
+      },
+      {
+        "tag": "P",
+        "cls": "slf-meta",
+        "right": 450
+      },
+      {
+        "tag": "NAV",
+        "cls": "slf-links",
+        "right": 450
+      },
+      {
+        "tag": "NAV",
+        "cls": "brand-tabbar",
+        "right": 471
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "right": 463
+      }
+    ],
+    "smallTaps": [],
+    "clippedText": [],
+    "pillish": 0,
+    "roleHints": {
+      "hasHero": false,
+      "hasTable": false,
+      "hasDday": false,
+      "hasPaper": false,
+      "hasDocMain": true
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0px",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Mobile Large",
+    "w": 430,
+    "h": 932,
+    "page": "privacy.html",
+    "clientW": 430,
+    "scrollW": 471,
+    "overflowX": true,
+    "overflowEls": [
+      {
+        "tag": "FOOTER",
+        "cls": "site-legal-footer",
+        "right": 470
+      },
+      {
+        "tag": "P",
+        "cls": "slf-meta",
+        "right": 450
+      },
+      {
+        "tag": "NAV",
+        "cls": "slf-links",
+        "right": 450
+      },
+      {
+        "tag": "NAV",
+        "cls": "brand-tabbar",
+        "right": 471
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "right": 463
+      }
+    ],
+    "smallTaps": [],
+    "clippedText": [],
+    "pillish": 0,
+    "roleHints": {
+      "hasHero": false,
+      "hasTable": false,
+      "hasDday": false,
+      "hasPaper": false,
+      "hasDocMain": true
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0px",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Mobile Large",
+    "w": 430,
+    "h": 932,
+    "page": "glossary.html",
+    "clientW": 430,
+    "scrollW": 430,
+    "overflowX": false,
+    "overflowEls": [],
+    "smallTaps": [
+      {
+        "t": "Anschreiben 저장",
+        "w": 29,
+        "h": 28
+      },
+      {
+        "t": "Anschreiben 복사",
+        "w": 29,
+        "h": 28
+      },
+      {
+        "t": "Motivationsschreiben",
+        "w": 126,
+        "h": 23
+      },
+      {
+        "t": "예시 문장",
+        "w": 60,
+        "h": 13
+      },
+      {
+        "t": "Aufnahmeprüfung 저장",
+        "w": 29,
+        "h": 28
+      },
+      {
+        "t": "Aufnahmeprüfung 복사",
+        "w": 29,
+        "h": 28
+      },
+      {
+        "t": "Eignungsprüfung",
+        "w": 104,
+        "h": 23
+      },
+      {
+        "t": "예시 문장",
+        "w": 60,
+        "h": 13
+      }
+    ],
+    "clippedText": [],
+    "pillish": 73,
+    "roleHints": {
+      "hasHero": true,
+      "hasTable": false,
+      "hasDday": true,
+      "hasPaper": false,
+      "hasDocMain": true
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0px",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Tablet",
+    "w": 768,
+    "h": 1024,
+    "page": "landing.html",
+    "clientW": 768,
+    "scrollW": 768,
+    "overflowX": false,
+    "overflowEls": [
+      {
+        "tag": "DIV",
+        "cls": "hc-detail",
+        "right": 1204
+      },
+      {
+        "tag": "DIV",
+        "cls": "hc-detail-hd",
+        "right": 1204
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "hc-detail-back",
+        "right": 848
+      },
+      {
+        "tag": "svg",
+        "cls": "[object SVGAnimatedString]",
+        "right": 833
+      },
+      {
+        "tag": "path",
+        "cls": "[object SVGAnimatedString]",
+        "right": 830
+      },
+      {
+        "tag": "SPAN",
+        "cls": "hc-detail-title",
+        "right": 905
+      }
+    ],
+    "smallTaps": [],
+    "clippedText": [],
+    "pillish": 0,
+    "roleHints": {
+      "hasHero": true,
+      "hasTable": false,
+      "hasDday": true,
+      "hasPaper": false,
+      "hasDocMain": false
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0px",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Tablet",
+    "w": 768,
+    "h": 1024,
+    "page": "search.html",
+    "clientW": 768,
+    "scrollW": 768,
+    "overflowX": false,
+    "overflowEls": [],
+    "smallTaps": [
+      {
+        "t": "다른 악기 고르기",
+        "w": 83,
+        "h": 15
+      },
+      {
+        "t": "조건을 잘 모르겠어요",
+        "w": 105,
+        "h": 15
+      }
+    ],
+    "clippedText": [],
+    "pillish": 41,
+    "roleHints": {
+      "hasHero": false,
+      "hasTable": true,
+      "hasDday": false,
+      "hasPaper": false,
+      "hasDocMain": false
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0px",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Tablet",
+    "w": 768,
+    "h": 1024,
+    "page": "cv.html",
+    "clientW": 768,
+    "scrollW": 768,
+    "overflowX": false,
+    "overflowEls": [],
+    "smallTaps": [
+      {
+        "t": "예시 보기",
+        "w": 44,
+        "h": 14
+      },
+      {
+        "t": "증명사진 넣기",
+        "w": 359,
+        "h": 30
+      }
+    ],
+    "clippedText": [
+      {
+        "t": "입시 서류 초안",
+        "sw": 169,
+        "cw": 1,
+        "cls": "sr-only"
+      }
+    ],
+    "pillish": 0,
+    "roleHints": {
+      "hasHero": false,
+      "hasTable": false,
+      "hasDday": false,
+      "hasPaper": true,
+      "hasDocMain": false
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0px",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Tablet",
+    "w": 768,
+    "h": 1024,
+    "page": "dashboard.html",
+    "clientW": 768,
+    "scrollW": 768,
+    "overflowX": false,
+    "overflowEls": [],
+    "smallTaps": [],
+    "clippedText": [],
+    "pillish": 19,
+    "roleHints": {
+      "hasHero": false,
+      "hasTable": false,
+      "hasDday": true,
+      "hasPaper": false,
+      "hasDocMain": false
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Tablet",
+    "w": 768,
+    "h": 1024,
+    "page": "guides/index.html",
+    "clientW": 768,
+    "scrollW": 768,
+    "overflowX": false,
+    "overflowEls": [],
+    "smallTaps": [],
+    "clippedText": [],
+    "pillish": 0,
+    "roleHints": {
+      "hasHero": true,
+      "hasTable": false,
+      "hasDday": true,
+      "hasPaper": false,
+      "hasDocMain": false
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0px",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Tablet",
+    "w": 768,
+    "h": 1024,
+    "page": "impressum.html",
+    "clientW": 768,
+    "scrollW": 808,
+    "overflowX": true,
+    "overflowEls": [
+      {
+        "tag": "FOOTER",
+        "cls": "site-legal-footer",
+        "right": 808
+      },
+      {
+        "tag": "P",
+        "cls": "slf-meta",
+        "right": 788
+      },
+      {
+        "tag": "NAV",
+        "cls": "slf-links",
+        "right": 788
+      }
+    ],
+    "smallTaps": [],
+    "clippedText": [],
+    "pillish": 0,
+    "roleHints": {
+      "hasHero": false,
+      "hasTable": false,
+      "hasDday": false,
+      "hasPaper": false,
+      "hasDocMain": true
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0px",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Tablet",
+    "w": 768,
+    "h": 1024,
+    "page": "privacy.html",
+    "clientW": 768,
+    "scrollW": 808,
+    "overflowX": true,
+    "overflowEls": [
+      {
+        "tag": "FOOTER",
+        "cls": "site-legal-footer",
+        "right": 808
+      },
+      {
+        "tag": "P",
+        "cls": "slf-meta",
+        "right": 788
+      },
+      {
+        "tag": "NAV",
+        "cls": "slf-links",
+        "right": 788
+      }
+    ],
+    "smallTaps": [],
+    "clippedText": [],
+    "pillish": 0,
+    "roleHints": {
+      "hasHero": false,
+      "hasTable": false,
+      "hasDday": false,
+      "hasPaper": false,
+      "hasDocMain": true
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0px",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Tablet",
+    "w": 768,
+    "h": 1024,
+    "page": "glossary.html",
+    "clientW": 768,
+    "scrollW": 768,
+    "overflowX": false,
+    "overflowEls": [],
+    "smallTaps": [
+      {
+        "t": "Anschreiben 저장",
+        "w": 29,
+        "h": 28
+      },
+      {
+        "t": "Anschreiben 복사",
+        "w": 29,
+        "h": 28
+      },
+      {
+        "t": "Motivationsschreiben",
+        "w": 126,
+        "h": 23
+      },
+      {
+        "t": "예시 문장",
+        "w": 60,
+        "h": 13
+      },
+      {
+        "t": "Aufnahmeprüfung 저장",
+        "w": 29,
+        "h": 28
+      },
+      {
+        "t": "Aufnahmeprüfung 복사",
+        "w": 29,
+        "h": 28
+      },
+      {
+        "t": "Eignungsprüfung",
+        "w": 104,
+        "h": 23
+      },
+      {
+        "t": "예시 문장",
+        "w": 60,
+        "h": 13
+      }
+    ],
+    "clippedText": [],
+    "pillish": 73,
+    "roleHints": {
+      "hasHero": true,
+      "hasTable": false,
+      "hasDday": true,
+      "hasPaper": false,
+      "hasDocMain": true
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0px",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Laptop",
+    "w": 1024,
+    "h": 768,
+    "page": "landing.html",
+    "clientW": 1024,
+    "scrollW": 1024,
+    "overflowX": false,
+    "overflowEls": [
+      {
+        "tag": "DIV",
+        "cls": "hc-detail",
+        "right": 1460
+      },
+      {
+        "tag": "DIV",
+        "cls": "hc-detail-hd",
+        "right": 1460
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "hc-detail-back",
+        "right": 1104
+      },
+      {
+        "tag": "svg",
+        "cls": "[object SVGAnimatedString]",
+        "right": 1089
+      },
+      {
+        "tag": "path",
+        "cls": "[object SVGAnimatedString]",
+        "right": 1086
+      },
+      {
+        "tag": "SPAN",
+        "cls": "hc-detail-title",
+        "right": 1161
+      }
+    ],
+    "smallTaps": [],
+    "clippedText": [],
+    "pillish": 0,
+    "roleHints": {
+      "hasHero": true,
+      "hasTable": false,
+      "hasDday": true,
+      "hasPaper": false,
+      "hasDocMain": false
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0px",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Laptop",
+    "w": 1024,
+    "h": 768,
+    "page": "search.html",
+    "clientW": 1024,
+    "scrollW": 1024,
+    "overflowX": false,
+    "overflowEls": [],
+    "smallTaps": [
+      {
+        "t": "다른 악기 고르기",
+        "w": 83,
+        "h": 15
+      },
+      {
+        "t": "조건을 잘 모르겠어요",
+        "w": 105,
+        "h": 15
+      }
+    ],
+    "clippedText": [],
+    "pillish": 41,
+    "roleHints": {
+      "hasHero": false,
+      "hasTable": true,
+      "hasDday": false,
+      "hasPaper": false,
+      "hasDocMain": false
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0px",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Laptop",
+    "w": 1024,
+    "h": 768,
+    "page": "cv.html",
+    "clientW": 1024,
+    "scrollW": 1024,
+    "overflowX": false,
+    "overflowEls": [
+      {
+        "tag": "DIV",
+        "cls": "cv-wm-diag",
+        "right": 1129
+      }
+    ],
+    "smallTaps": [
+      {
+        "t": "예시 보기",
+        "w": 44,
+        "h": 14
+      },
+      {
+        "t": "증명사진 넣기",
+        "w": 180,
+        "h": 30
+      }
+    ],
+    "clippedText": [
+      {
+        "t": "입시 서류 초안",
+        "sw": 169,
+        "cw": 1,
+        "cls": "sr-only"
+      }
+    ],
+    "pillish": 0,
+    "roleHints": {
+      "hasHero": false,
+      "hasTable": false,
+      "hasDday": false,
+      "hasPaper": true,
+      "hasDocMain": false
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0px",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Laptop",
+    "w": 1024,
+    "h": 768,
+    "page": "dashboard.html",
+    "clientW": 1024,
+    "scrollW": 1024,
+    "overflowX": false,
+    "overflowEls": [],
+    "smallTaps": [],
+    "clippedText": [],
+    "pillish": 19,
+    "roleHints": {
+      "hasHero": false,
+      "hasTable": false,
+      "hasDday": true,
+      "hasPaper": false,
+      "hasDocMain": false
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Laptop",
+    "w": 1024,
+    "h": 768,
+    "page": "guides/index.html",
+    "clientW": 1024,
+    "scrollW": 1024,
+    "overflowX": false,
+    "overflowEls": [],
+    "smallTaps": [],
+    "clippedText": [],
+    "pillish": 0,
+    "roleHints": {
+      "hasHero": true,
+      "hasTable": false,
+      "hasDday": true,
+      "hasPaper": false,
+      "hasDocMain": false
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0px",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Laptop",
+    "w": 1024,
+    "h": 768,
+    "page": "impressum.html",
+    "clientW": 1024,
+    "scrollW": 1064,
+    "overflowX": true,
+    "overflowEls": [
+      {
+        "tag": "FOOTER",
+        "cls": "site-legal-footer",
+        "right": 1064
+      },
+      {
+        "tag": "P",
+        "cls": "slf-meta",
+        "right": 1044
+      },
+      {
+        "tag": "NAV",
+        "cls": "slf-links",
+        "right": 1044
+      }
+    ],
+    "smallTaps": [],
+    "clippedText": [],
+    "pillish": 0,
+    "roleHints": {
+      "hasHero": false,
+      "hasTable": false,
+      "hasDday": false,
+      "hasPaper": false,
+      "hasDocMain": true
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0px",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Laptop",
+    "w": 1024,
+    "h": 768,
+    "page": "privacy.html",
+    "clientW": 1024,
+    "scrollW": 1064,
+    "overflowX": true,
+    "overflowEls": [
+      {
+        "tag": "FOOTER",
+        "cls": "site-legal-footer",
+        "right": 1064
+      },
+      {
+        "tag": "P",
+        "cls": "slf-meta",
+        "right": 1044
+      },
+      {
+        "tag": "NAV",
+        "cls": "slf-links",
+        "right": 1044
+      }
+    ],
+    "smallTaps": [],
+    "clippedText": [],
+    "pillish": 0,
+    "roleHints": {
+      "hasHero": false,
+      "hasTable": false,
+      "hasDday": false,
+      "hasPaper": false,
+      "hasDocMain": true
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0px",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Laptop",
+    "w": 1024,
+    "h": 768,
+    "page": "glossary.html",
+    "clientW": 1024,
+    "scrollW": 1024,
+    "overflowX": false,
+    "overflowEls": [],
+    "smallTaps": [
+      {
+        "t": "Anschreiben 저장",
+        "w": 29,
+        "h": 28
+      },
+      {
+        "t": "Anschreiben 복사",
+        "w": 29,
+        "h": 28
+      },
+      {
+        "t": "Motivationsschreiben",
+        "w": 126,
+        "h": 23
+      },
+      {
+        "t": "예시 문장",
+        "w": 60,
+        "h": 13
+      },
+      {
+        "t": "Aufnahmeprüfung 저장",
+        "w": 29,
+        "h": 28
+      },
+      {
+        "t": "Aufnahmeprüfung 복사",
+        "w": 29,
+        "h": 28
+      },
+      {
+        "t": "Eignungsprüfung",
+        "w": 104,
+        "h": 23
+      },
+      {
+        "t": "예시 문장",
+        "w": 60,
+        "h": 13
+      }
+    ],
+    "clippedText": [],
+    "pillish": 73,
+    "roleHints": {
+      "hasHero": true,
+      "hasTable": false,
+      "hasDday": true,
+      "hasPaper": false,
+      "hasDocMain": true
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0px",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Desktop",
+    "w": 1440,
+    "h": 900,
+    "page": "landing.html",
+    "clientW": 1440,
+    "scrollW": 1440,
+    "overflowX": false,
+    "overflowEls": [
+      {
+        "tag": "DIV",
+        "cls": "hc-detail",
+        "right": 1876
+      },
+      {
+        "tag": "DIV",
+        "cls": "hc-detail-hd",
+        "right": 1876
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "hc-detail-back",
+        "right": 1520
+      },
+      {
+        "tag": "svg",
+        "cls": "[object SVGAnimatedString]",
+        "right": 1505
+      },
+      {
+        "tag": "path",
+        "cls": "[object SVGAnimatedString]",
+        "right": 1502
+      },
+      {
+        "tag": "SPAN",
+        "cls": "hc-detail-title",
+        "right": 1577
+      }
+    ],
+    "smallTaps": [],
+    "clippedText": [],
+    "pillish": 0,
+    "roleHints": {
+      "hasHero": true,
+      "hasTable": false,
+      "hasDday": true,
+      "hasPaper": false,
+      "hasDocMain": false
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0px",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Desktop",
+    "w": 1440,
+    "h": 900,
+    "page": "search.html",
+    "clientW": 1440,
+    "scrollW": 1440,
+    "overflowX": false,
+    "overflowEls": [],
+    "smallTaps": [
+      {
+        "t": "다른 악기 고르기",
+        "w": 83,
+        "h": 15
+      },
+      {
+        "t": "조건을 잘 모르겠어요",
+        "w": 105,
+        "h": 15
+      }
+    ],
+    "clippedText": [],
+    "pillish": 41,
+    "roleHints": {
+      "hasHero": false,
+      "hasTable": true,
+      "hasDday": false,
+      "hasPaper": false,
+      "hasDocMain": false
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0px",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Desktop",
+    "w": 1440,
+    "h": 900,
+    "page": "cv.html",
+    "clientW": 1440,
+    "scrollW": 1440,
+    "overflowX": false,
+    "overflowEls": [],
+    "smallTaps": [
+      {
+        "t": "예시 보기",
+        "w": 44,
+        "h": 14
+      },
+      {
+        "t": "증명사진 넣기",
+        "w": 255,
+        "h": 30
+      }
+    ],
+    "clippedText": [
+      {
+        "t": "입시 서류 초안",
+        "sw": 169,
+        "cw": 1,
+        "cls": "sr-only"
+      }
+    ],
+    "pillish": 0,
+    "roleHints": {
+      "hasHero": false,
+      "hasTable": false,
+      "hasDday": false,
+      "hasPaper": true,
+      "hasDocMain": false
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0px",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Desktop",
+    "w": 1440,
+    "h": 900,
+    "page": "dashboard.html",
+    "clientW": 1440,
+    "scrollW": 1440,
+    "overflowX": false,
+    "overflowEls": [],
+    "smallTaps": [],
+    "clippedText": [],
+    "pillish": 19,
+    "roleHints": {
+      "hasHero": false,
+      "hasTable": false,
+      "hasDday": true,
+      "hasPaper": false,
+      "hasDocMain": false
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Desktop",
+    "w": 1440,
+    "h": 900,
+    "page": "guides/index.html",
+    "clientW": 1440,
+    "scrollW": 1440,
+    "overflowX": false,
+    "overflowEls": [],
+    "smallTaps": [],
+    "clippedText": [],
+    "pillish": 0,
+    "roleHints": {
+      "hasHero": true,
+      "hasTable": false,
+      "hasDday": true,
+      "hasPaper": false,
+      "hasDocMain": false
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0px",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Desktop",
+    "w": 1440,
+    "h": 900,
+    "page": "impressum.html",
+    "clientW": 1440,
+    "scrollW": 1480,
+    "overflowX": true,
+    "overflowEls": [
+      {
+        "tag": "FOOTER",
+        "cls": "site-legal-footer",
+        "right": 1480
+      },
+      {
+        "tag": "P",
+        "cls": "slf-meta",
+        "right": 1460
+      },
+      {
+        "tag": "NAV",
+        "cls": "slf-links",
+        "right": 1460
+      }
+    ],
+    "smallTaps": [],
+    "clippedText": [],
+    "pillish": 0,
+    "roleHints": {
+      "hasHero": false,
+      "hasTable": false,
+      "hasDday": false,
+      "hasPaper": false,
+      "hasDocMain": true
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0px",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Desktop",
+    "w": 1440,
+    "h": 900,
+    "page": "privacy.html",
+    "clientW": 1440,
+    "scrollW": 1480,
+    "overflowX": true,
+    "overflowEls": [
+      {
+        "tag": "FOOTER",
+        "cls": "site-legal-footer",
+        "right": 1480
+      },
+      {
+        "tag": "P",
+        "cls": "slf-meta",
+        "right": 1460
+      },
+      {
+        "tag": "NAV",
+        "cls": "slf-links",
+        "right": 1460
+      }
+    ],
+    "smallTaps": [],
+    "clippedText": [],
+    "pillish": 0,
+    "roleHints": {
+      "hasHero": false,
+      "hasTable": false,
+      "hasDday": false,
+      "hasPaper": false,
+      "hasDocMain": true
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0px",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Desktop",
+    "w": 1440,
+    "h": 900,
+    "page": "glossary.html",
+    "clientW": 1440,
+    "scrollW": 1440,
+    "overflowX": false,
+    "overflowEls": [],
+    "smallTaps": [
+      {
+        "t": "Anschreiben 저장",
+        "w": 29,
+        "h": 28
+      },
+      {
+        "t": "Anschreiben 복사",
+        "w": 29,
+        "h": 28
+      },
+      {
+        "t": "Motivationsschreiben",
+        "w": 126,
+        "h": 23
+      },
+      {
+        "t": "예시 문장",
+        "w": 60,
+        "h": 13
+      },
+      {
+        "t": "Aufnahmeprüfung 저장",
+        "w": 29,
+        "h": 28
+      },
+      {
+        "t": "Aufnahmeprüfung 복사",
+        "w": 29,
+        "h": 28
+      },
+      {
+        "t": "Eignungsprüfung",
+        "w": 104,
+        "h": 23
+      },
+      {
+        "t": "예시 문장",
+        "w": 60,
+        "h": 13
+      }
+    ],
+    "clippedText": [],
+    "pillish": 73,
+    "roleHints": {
+      "hasHero": true,
+      "hasTable": false,
+      "hasDday": true,
+      "hasPaper": false,
+      "hasDocMain": true
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0px",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Large Desktop",
+    "w": 1920,
+    "h": 1080,
+    "page": "landing.html",
+    "clientW": 1920,
+    "scrollW": 1920,
+    "overflowX": false,
+    "overflowEls": [
+      {
+        "tag": "DIV",
+        "cls": "hc-detail",
+        "right": 2356
+      },
+      {
+        "tag": "DIV",
+        "cls": "hc-detail-hd",
+        "right": 2356
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "hc-detail-back",
+        "right": 2000
+      },
+      {
+        "tag": "svg",
+        "cls": "[object SVGAnimatedString]",
+        "right": 1985
+      },
+      {
+        "tag": "path",
+        "cls": "[object SVGAnimatedString]",
+        "right": 1982
+      },
+      {
+        "tag": "SPAN",
+        "cls": "hc-detail-title",
+        "right": 2057
+      }
+    ],
+    "smallTaps": [],
+    "clippedText": [],
+    "pillish": 0,
+    "roleHints": {
+      "hasHero": true,
+      "hasTable": false,
+      "hasDday": true,
+      "hasPaper": false,
+      "hasDocMain": false
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0px",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Large Desktop",
+    "w": 1920,
+    "h": 1080,
+    "page": "search.html",
+    "clientW": 1920,
+    "scrollW": 1920,
+    "overflowX": false,
+    "overflowEls": [],
+    "smallTaps": [
+      {
+        "t": "다른 악기 고르기",
+        "w": 83,
+        "h": 15
+      },
+      {
+        "t": "조건을 잘 모르겠어요",
+        "w": 105,
+        "h": 15
+      }
+    ],
+    "clippedText": [],
+    "pillish": 41,
+    "roleHints": {
+      "hasHero": false,
+      "hasTable": true,
+      "hasDday": false,
+      "hasPaper": false,
+      "hasDocMain": false
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0px",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Large Desktop",
+    "w": 1920,
+    "h": 1080,
+    "page": "cv.html",
+    "clientW": 1920,
+    "scrollW": 1920,
+    "overflowX": false,
+    "overflowEls": [],
+    "smallTaps": [
+      {
+        "t": "예시 보기",
+        "w": 44,
+        "h": 14
+      },
+      {
+        "t": "증명사진 넣기",
+        "w": 255,
+        "h": 30
+      }
+    ],
+    "clippedText": [
+      {
+        "t": "입시 서류 초안",
+        "sw": 169,
+        "cw": 1,
+        "cls": "sr-only"
+      }
+    ],
+    "pillish": 0,
+    "roleHints": {
+      "hasHero": false,
+      "hasTable": false,
+      "hasDday": false,
+      "hasPaper": true,
+      "hasDocMain": false
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0px",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Large Desktop",
+    "w": 1920,
+    "h": 1080,
+    "page": "dashboard.html",
+    "clientW": 1920,
+    "scrollW": 1920,
+    "overflowX": false,
+    "overflowEls": [],
+    "smallTaps": [],
+    "clippedText": [],
+    "pillish": 19,
+    "roleHints": {
+      "hasHero": false,
+      "hasTable": false,
+      "hasDday": true,
+      "hasPaper": false,
+      "hasDocMain": false
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Large Desktop",
+    "w": 1920,
+    "h": 1080,
+    "page": "guides/index.html",
+    "clientW": 1920,
+    "scrollW": 1920,
+    "overflowX": false,
+    "overflowEls": [],
+    "smallTaps": [],
+    "clippedText": [],
+    "pillish": 0,
+    "roleHints": {
+      "hasHero": true,
+      "hasTable": false,
+      "hasDday": true,
+      "hasPaper": false,
+      "hasDocMain": false
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0px",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Large Desktop",
+    "w": 1920,
+    "h": 1080,
+    "page": "impressum.html",
+    "clientW": 1920,
+    "scrollW": 1960,
+    "overflowX": true,
+    "overflowEls": [
+      {
+        "tag": "FOOTER",
+        "cls": "site-legal-footer",
+        "right": 1960
+      },
+      {
+        "tag": "P",
+        "cls": "slf-meta",
+        "right": 1940
+      },
+      {
+        "tag": "NAV",
+        "cls": "slf-links",
+        "right": 1940
+      }
+    ],
+    "smallTaps": [],
+    "clippedText": [],
+    "pillish": 0,
+    "roleHints": {
+      "hasHero": false,
+      "hasTable": false,
+      "hasDday": false,
+      "hasPaper": false,
+      "hasDocMain": true
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0px",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Large Desktop",
+    "w": 1920,
+    "h": 1080,
+    "page": "privacy.html",
+    "clientW": 1920,
+    "scrollW": 1960,
+    "overflowX": true,
+    "overflowEls": [
+      {
+        "tag": "FOOTER",
+        "cls": "site-legal-footer",
+        "right": 1960
+      },
+      {
+        "tag": "P",
+        "cls": "slf-meta",
+        "right": 1940
+      },
+      {
+        "tag": "NAV",
+        "cls": "slf-links",
+        "right": 1940
+      }
+    ],
+    "smallTaps": [],
+    "clippedText": [],
+    "pillish": 0,
+    "roleHints": {
+      "hasHero": false,
+      "hasTable": false,
+      "hasDday": false,
+      "hasPaper": false,
+      "hasDocMain": true
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0px",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  },
+  {
+    "viewport": "Large Desktop",
+    "w": 1920,
+    "h": 1080,
+    "page": "glossary.html",
+    "clientW": 1920,
+    "scrollW": 1920,
+    "overflowX": false,
+    "overflowEls": [],
+    "smallTaps": [
+      {
+        "t": "Anschreiben 저장",
+        "w": 29,
+        "h": 28
+      },
+      {
+        "t": "Anschreiben 복사",
+        "w": 29,
+        "h": 28
+      },
+      {
+        "t": "Motivationsschreiben",
+        "w": 126,
+        "h": 23
+      },
+      {
+        "t": "예시 문장",
+        "w": 60,
+        "h": 13
+      },
+      {
+        "t": "Aufnahmeprüfung 저장",
+        "w": 29,
+        "h": 28
+      },
+      {
+        "t": "Aufnahmeprüfung 복사",
+        "w": 29,
+        "h": 28
+      },
+      {
+        "t": "Eignungsprüfung",
+        "w": 104,
+        "h": 23
+      },
+      {
+        "t": "예시 문장",
+        "w": 60,
+        "h": 13
+      }
+    ],
+    "clippedText": [],
+    "pillish": 73,
+    "roleHints": {
+      "hasHero": true,
+      "hasTable": false,
+      "hasDday": true,
+      "hasPaper": false,
+      "hasDocMain": true
+    },
+    "tokens": {
+      "ink": "#0A0A0A",
+      "paper": "#F2EFE6",
+      "signal": "#C8FF2E",
+      "blue": "#315CFF",
+      "radiusPill": "0px",
+      "radiusCard": "0px"
+    },
+    "nav": true,
+    "wordmark": "HZ443",
+    "unknownGray": "rgb(10, 10, 10)"
+  }
+]

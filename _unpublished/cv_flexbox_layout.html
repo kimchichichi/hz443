@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lebenslauf</title>
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --text:#111;
+    --muted:#555;
+    --rule:#cfcfcf;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html, body { height: 100%; }
+
+  body {
+    background: #f5f5f5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    color: var(--text);
+    font-family: 'Source Sans 3', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* PRO MIX: DIN (Bahnschrift) for headings */
+  .name, .section-title, .job {
+    font-family: 'Bahnschrift', 'DIN Alternate', sans-serif;
+  }
+
+  /* TOGGLE UI */
+  .controls {
+    margin-bottom: 20px;
+    display: flex;
+    gap: 10px;
+  }
+
+  .btn {
+    padding: 8px 14px;
+    border: 1px solid #ccc;
+    background: white;
+    cursor: pointer;
+    font-size: 13px;
+  }
+
+  .btn.active { background: #111; color: white; }
+
+  /* A4 SIZE (screen) */
+  .page {
+    width: 210mm;
+    height: 297mm;
+    background: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.08);
+    display: flex;
+    overflow: hidden; /* prevent print overflow scaling */
+  }
+
+  .container {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    border: 1px solid var(--rule);
+  }
+
+  /* LEFT COLUMN */
+  .sidebar {
+    width: 35%;
+    padding: 22mm 14mm 18mm 16mm;
+    border-right: 1px solid var(--rule);
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .profile-img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    background: #ddd;
+    border-radius: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #777;
+    font-size: 9pt;
+    letter-spacing: 0.08em;
+  }
+
+  .name {
+    font-size: 28pt;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    line-height: 1.02;
+  }
+
+  .contact {
+    font-size: 10pt;
+    line-height: 1.6;
+    letter-spacing: 0.01em;
+  }
+
+  .section-title {
+    margin-top: 6px;
+    font-size: 10pt;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+  }
+
+  .list {
+    margin-left: 14px;
+    font-size: 10pt;
+    line-height: 1.6;
+  }
+
+  /* RIGHT COLUMN */
+  .main {
+    width: 65%;
+    padding: 20mm 18mm 18mm 18mm;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .header {
+    text-align: right;
+    font-style: italic;
+    font-size: 11pt;
+    letter-spacing: 0.1em;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .job {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    font-size: 11pt;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+  }
+
+  .date {
+    font-weight: 400;
+    color: var(--muted);
+    letter-spacing: 0.02em;
+  }
+
+  .subsection { margin-top: 8px; }
+
+  .section + .section { margin-top: 10px; }
+
+  /* DIVIDER STYLE */
+  .divider {
+    height: 1px;
+    background: var(--rule);
+    opacity: 0.6;
+    margin: 6px 0 2px 0;
+  }
+
+  .creative .divider {
+    opacity: 0.3;
+    transform: scaleX(0.6);
+    transform-origin: left;
+  }
+
+  .conservative .divider {
+    opacity: 0.8;
+    transform: scaleX(1);
+  }
+
+  /* ===== PRINT PERFECT SETTINGS ===== */
+  @page {
+    size: A4;
+    margin: 0; /* critical: no browser margins */
+  }
+
+  @media print {
+    html, body {
+      width: 210mm;
+      height: 297mm;
+      background: white;
+    }
+
+    body {
+      padding: 0;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .controls { display: none; }
+
+    .page {
+      width: 210mm;
+      height: 297mm;
+      margin: 0;
+      box-shadow: none;
+      page-break-after: always;
+    }
+
+    .container {
+      border: none; /* avoid subtle scaling issues */
+    }
+
+    /* prevent content shifts */
+    * {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+  }
+</style>
+</head>
+<body class="creative">
+
+<div class="controls">
+  <button class="btn active" onclick="setMode('creative', this)">Creative</button>
+  <button class="btn" onclick="setMode('conservative', this)">Conservative</button>
+</div>
+
+<div class="page">
+  <div class="container">
+  
+  <aside class="sidebar">
+
+    <!-- TOP BLOCK -->
+    <div style="display:flex; gap:12px; align-items:flex-start;">
+      <div class="profile-img" style="width:40%;" aria-label="Profilfoto Platzhalter">FOTO</div>
+
+      <div style="flex:1; display:flex; flex-direction:column; gap:6px;">
+        <div class="name" style="font-size:24pt;">
+          BENJAMIN<br>TIMMLER
+        </div>
+
+        <div class="contact">
+          ☎ 0177 / 8783106<br>
+          ✉ bentimke27@gmail.com<br>
+          📍 Rosenberg Str. 10, 96317 Kronach
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">KÜNSTLERISCHE PRAXIS</div>
+      <div class="divider"></div>
+      <ul class="list">
+        <li>Jugendclub, Theater Hof</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <div class="section-title">NEBENJOB & PRAKTIKUM</div>
+      <div class="divider"></div>
+      <ul class="list">
+        <li>Küchenhilfe im Restaurant</li>
+        <li>Landwirtschaftspraktikum</li>
+        <li>Kfz-Werkstatt Praktikum</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <div class="section-title">SPRACHEN</div>
+      <div class="divider"></div>
+      <div class="contact">
+        Deutsch (Muttersprache)<br>
+        Ungarisch (Muttersprache)<br>
+        Englisch (B2/C1)<br>
+        Französisch (B1)
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="header">KLAVIERLEHRER & KORREPETITOR</div>
+
+    <div class="section">
+      <div class="section-title">BERUFSERFAHRUNG</div>
+      <div class="divider"></div>
+
+      <div class="subsection">
+        <div class="job">
+          <span>KORREPETITOR</span>
+          <span class="date">seit 09/2019</span>
+        </div>
+        <ul class="list">
+          <li>Eigenverantwortliche Korrepetition</li>
+          <li>Begleitung von Sänger:innen</li>
+          <li>Prima Vista</li>
+        </ul>
+      </div>
+
+      <div class="subsection">
+        <div class="job">
+          <span>KLAVIERLEHRER (PRIVAT)</span>
+          <span class="date">seit 09/2018</span>
+        </div>
+        <ul class="list">
+          <li>Klavierunterricht für Kinder</li>
+          <li>Individuelle Förderung</li>
+          <li>Methodisches Arbeiten</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">SCHULBILDUNG UND STUDIUM</div>
+      <div class="divider"></div>
+
+      <div class="subsection">
+        <div class="job">
+          <span>Berufsfachschule für Musik</span>
+          <span class="date">seit 09/2025</span>
+        </div>
+        <ul class="list">
+          <li>Pädagogisches Aufbaujahr</li>
+        </ul>
+      </div>
+
+      <div class="subsection">
+        <div class="job">
+          <span>Hochschule für Musik Leipzig</span>
+          <span class="date">10/2023 - 08/2024</span>
+        </div>
+        <ul class="list">
+          <li>Lehramt Musik und Französisch</li>
+        </ul>
+      </div>
+
+    </div>
+
+  </main>
+
+  </div>
+</div>
+
+<script>
+function setMode(mode, el){
+  const body = document.body;
+  body.classList.remove('creative','conservative');
+  body.classList.add(mode);
+
+  document.querySelectorAll('.btn').forEach(b=>b.classList.remove('active'));
+  el.classList.add('active');
+}
+</script>
+</body>
+</html>

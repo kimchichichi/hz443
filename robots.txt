@@ -1,0 +1,30 @@
+User-agent: *
+Allow: /
+Allow: /landing.html
+Allow: /search.html
+Allow: /cv.html
+Allow: /glossary.html
+Allow: /guides/
+Allow: /dashboard.html
+Allow: /about.html
+Allow: /contact.html
+Allow: /legal.html
+Allow: /universities.json
+Allow: /favicon.svg
+Allow: /sitemap.xml
+
+Disallow: /_unpublished/
+Disallow: /docs/
+Disallow: /supabase/
+Disallow: /tools/
+Disallow: /snapshots/
+Disallow: /payment-success.html
+Disallow: /*.py$
+Disallow: /*.bak$
+Disallow: /crawl_
+Disallow: /hfm_
+Disallow: /backup.py
+Disallow: /page_hashes.json
+Disallow: /uv.lock
+
+Sitemap: /sitemap.xml

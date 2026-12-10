@@ -1,0 +1,9 @@
+# 로컬/CLI 배포용 최소 설정. 프로젝트 ref 는 대시보드 URL 과 같다.
+project_id = "uradligjnxqddfdnkclk"
+
+[functions.confirm-payment]
+# 브라우저 anon 키로 호출한다. JWT 사용자 로그인은 쓰지 않는다.
+verify_jwt = false
+
+[functions.kakao-ready]
+verify_jwt = false
